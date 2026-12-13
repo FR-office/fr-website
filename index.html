@@ -1,0 +1,431 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset=utf8><meta name="robots" content="noindex,nofollow"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Fertilizer Research Website</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: final site; demo C's tabbed structure in demo A's look
+   IDEA a research company's printed prospectus: warm paper, serif headlines, ruled lists, separate pages
+   PICTURE opening logo film (with sound on request), then large dark lab photos heading each page
+   COLOUR from demo A: white ground, ink #14211a, deep logo green #1d5e36, leaf #3e9c4c, wood #f3ece1; no black, darkest is #123d24
+   TYPE from demo A: Rubik 600 headlines + Heebo text, both languages
+   LAYOUT each page = dark photo header with big serif title, then ruled editorial rows; phone stacks rows */
+:root{--paper:#ffffff;--wood:#f3ece1;--ink:#14211a;--mute:#4b5d52;--line:#dbe3dd;--leaf:#2a7536;--deep:#1d5e36;--night:#174d2c;--foot:#123d24}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:light}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Heebo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,Heebo,sans-serif;font-weight:600;line-height:1.1;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(32px,4.2vw,54px);margin-bottom:16px}
+p{margin:0 0 12px}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.mute{color:var(--mute)}
+.lead{font-size:clamp(18px,1.7vw,21px);max-width:38em}
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;padding-block:12px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));color:#fff;background:linear-gradient(rgba(18,61,36,.75),rgba(18,61,36,0))}
+header.solid{background:rgba(23,77,44,.96)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--night);z-index:21}
+.nav{max-width:1240px;margin-inline:auto;display:flex;align-items:center;gap:26px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 15px Rubik,sans-serif;letter-spacing:.04em;white-space:nowrap}
+.brand img{width:46px;height:46px;background:#fff;border-radius:50%;padding:2px}
+.tabs{display:flex;gap:24px;margin-inline-start:auto}
+.tabs a{text-decoration:none;color:#d3e8da;font-size:15px;padding-block:6px;border-bottom:1px solid transparent}
+.tabs a:hover{color:#fff}
+.tabs a.on{color:#fff;border-bottom-color:#fff}
+.lang{background:none;border:0;color:#fff;font:500 14px Heebo,sans-serif;cursor:pointer;padding:8px}
+.start{background:var(--leaf);border:0;padding:10px 18px;border-radius:6px;font-weight:500;text-decoration:none;font-size:14px;white-space:nowrap}
+.menu{display:none;background:none;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:4px;padding:8px 12px;font:500 14px Heebo,sans-serif}
+.ph{position:relative;min-height:min(78svh,700px);display:grid;align-items:end;color:#fff;background:var(--foot);overflow:hidden}
+.ph.short{min-height:min(56svh,480px)}
+.ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,40,22,.92),rgba(10,40,22,.35) 60%,rgba(10,40,22,.1))}
+.ph .wrap{position:relative;z-index:1;width:100%}
+.ph h1{font-size:clamp(42px,7.4vw,100px);max-width:12em;margin-bottom:20px}
+.ph.short h1{font-size:clamp(38px,5.6vw,76px)}
+.ph p{max-width:36em;color:#dfeee3;font-size:clamp(17px,1.5vw,19px)}
+.kick{font-size:14px;color:#b8e0c2;font-weight:500;margin-bottom:14px}
+.links{display:flex;gap:26px;margin-top:22px;flex-wrap:wrap}
+.links a{text-decoration:none;padding:12px 22px;border-radius:6px;background:var(--leaf);color:#fff;font-weight:500}
+.links a+a{background:transparent;border:1px solid currentColor}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,6vw,96px);align-items:start}
+.rows{border-top:2px solid var(--deep)}
+.row{display:grid;grid-template-columns:3em minmax(0,1.1fr) minmax(0,1.3fr) 9em;gap:24px;padding-block:28px;border-bottom:1px solid var(--line);align-items:baseline}
+.row .n{font:600 14px Rubik,sans-serif;color:var(--leaf)}
+.row h3{font-size:clamp(20px,2.2vw,26px);color:var(--deep)}
+.row p{margin:0;color:var(--mute);font-size:16px}
+.row .tag{font:600 12px Rubik,Heebo,sans-serif;color:var(--leaf);text-align:end;letter-spacing:.04em}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--deep);margin-top:28px}
+.steps div{padding:22px 18px 6px 0;border-inline-end:1px solid var(--line)}
+[dir=rtl] .steps div{padding:22px 0 6px 18px}
+.steps div:last-child{border:0}
+.steps b{display:block;font:600 21px Rubik,sans-serif;margin-bottom:6px;color:var(--deep)}
+.steps span{color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font:500 14px Heebo,sans-serif;cursor:pointer;color:var(--ink);min-height:40px}
+.chips button.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 28px;border-top:2px solid var(--deep);padding-top:32px}
+.proj{display:flex;flex-direction:column}
+.proj video,.proj .slot{width:100%;aspect-ratio:16/9;display:block;border-radius:8px;margin-bottom:16px}
+.proj video{background:var(--foot)}
+.proj img.pi{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:8px;margin-bottom:16px}
+.proj .slot{background:var(--wood);border:1px dashed #d6cbb8;display:grid;place-items:center;align-content:center;gap:6px;color:#a59c8c;font-size:13px}
+.proj .slot svg{width:34px;height:34px}
+.proj .ptag{font:600 12px Rubik,Heebo,sans-serif;color:var(--leaf);letter-spacing:.04em}
+.proj h3{font-size:clamp(20px,1.9vw,24px);margin:6px 0 4px;color:var(--deep)}
+.proj .cl{font-weight:500;font-size:15px;margin-bottom:8px}
+.proj p{color:var(--mute);font-size:16px;margin:0}
+@media(max-width:980px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.pending{border:1px dashed var(--line);background:var(--wood);border-radius:6px;padding:22px;margin-top:28px;color:var(--mute);font-size:15px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:32px}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:6px}
+.gal img.wide{grid-column:span 2;aspect-ratio:auto;height:100%}
+@media(min-width:601px){.gal img.tall2{grid-row:span 2}.gal img.fill{aspect-ratio:auto;height:100%;min-height:0}}
+.dark{background:var(--deep);color:#fff}
+.dark .steps b{color:#fff}.dark .steps span{color:#cfe3d5}.dark .steps div{border-color:rgba(255,255,255,.2)}
+.dark .mute{color:#cfe3d5}
+.cta h2{max-width:16em}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+input,textarea,select{font:16px Heebo,sans-serif;padding:12px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:6px}
+textarea{min-height:130px}
+.full{grid-column:1/-1}
+.send{justify-self:start;background:var(--leaf);color:#fff;border:0;padding:13px 26px;border-radius:6px;font:500 15px Heebo,sans-serif;cursor:pointer}
+.ok{background:var(--deep);color:#fff;padding:14px;border-radius:6px}
+.note{font-size:13px;color:var(--mute)}
+footer{background:var(--foot);color:#cfe3d5;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:hue-rotate(-8deg) saturate(1.1)}
+.snd{position:absolute;z-index:2;top:calc(env(safe-area-inset-top,0px) + 84px);inset-inline-end:max(5vw,16px);display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,255,255,.7);background:rgba(18,61,36,.55);color:#fff;padding:10px 16px;border-radius:999px;font:500 14px Heebo,sans-serif;cursor:pointer;min-height:44px}
+.snd svg{width:18px;height:18px}
+.snd.on #x1{display:none}.snd:not(.on) #w1{display:none}
+@media(prefers-reduced-motion:reduce){.ph video{display:none}}
+.people{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 28px;margin-top:28px}
+@media(max-width:900px){.people{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}.person .ph0{width:120px;height:120px}}
+.person{text-align:center}
+.lead1{grid-template-columns:minmax(0,1fr)!important;margin-bottom:12px}
+.lead1 .ph0{width:200px!important;height:200px!important}
+.lead1 h3{font-size:24px}
+.person .ph0{width:160px;height:160px;border-radius:50%;margin:0 auto 16px;overflow:hidden;background:var(--wood);border:4px solid #fff;box-shadow:0 0 0 2px var(--leaf);display:grid;place-items:center}
+.person .ph0 img{width:100%;height:100%;object-fit:cover}
+.person .ph0 svg{width:70%;height:70%;color:#c9bfae}
+.person h3{font-size:20px;color:var(--deep);margin-bottom:2px}
+.person .role{font-weight:500;color:var(--leaf);font-size:15px;margin-bottom:6px}
+.person p{font-size:15px;line-height:1.5;color:var(--mute);margin:0 auto;max-width:19em}
+.person.ghost h3,.person.ghost .role,.person.ghost p{color:#a59c8c}
+.page{display:none}
+.page.on{display:block}
+@media(max-width:980px){.row{grid-template-columns:2.4em minmax(0,1fr) 7em}.row p{grid-column:2/-1}.proj{grid-template-columns:minmax(0,1fr)}.split{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.tabs{display:none;position:absolute;top:100%;inset-inline:0;flex-direction:column;gap:0;background:rgba(23,77,44,.98);padding:8px max(5vw,16px)}.tabs.open{display:flex}.tabs a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1)}.menu{display:block;margin-inline-start:auto}.start{display:none}}
+@media(max-width:600px){.brand span{display:none}.row{grid-template-columns:minmax(0,1fr)}.row p{grid-column:auto}.row .n{display:none}.row .tag{text-align:start}.steps{grid-template-columns:minmax(0,1fr)}.steps div{border-inline-end:0;border-bottom:1px solid var(--line);padding-bottom:16px}.gal{grid-template-columns:1fr 1fr}.gal img.wide{grid-column:span 2;aspect-ratio:3/2}form{grid-template-columns:minmax(0,1fr)}}
+.ctr{text-align:center}
+.ph.vid{min-height:0;aspect-ratio:16/9;max-height:92svh}
+.ph.vid::after{display:none}
+.intro{padding-bottom:0}
+.intro h1{font-size:clamp(34px,5vw,68px);color:var(--deep);max-width:14em;margin-bottom:18px}
+.intro .kick{color:var(--leaf)}
+.intro p{max-width:40em;color:var(--mute);font-size:clamp(17px,1.5vw,19px)}
+.intro .links a+a{color:var(--deep)}
+.eqg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.eqg img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:6px}
+.eqg{grid-template-columns:repeat(5,minmax(0,1fr))}.eqg img.wide{grid-column:span 2;aspect-ratio:auto;height:100%}
+@media(max-width:600px){.eqg{grid-template-columns:repeat(3,minmax(0,1fr))}.eqg img.wide{grid-column:span 3;order:-1;height:auto;aspect-ratio:16/9}}
+.people{max-width:1080px;margin-inline:auto}
+.steps.eq5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:980px){.steps.eq5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.steps.eq5{grid-template-columns:minmax(0,1fr)}}
+.skip{position:absolute;z-index:100;top:-80px;inset-inline-start:12px;background:#fff;color:var(--ink);padding:10px 18px;border-radius:6px;font-weight:500;text-decoration:none}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid #f5c542;outline-offset:2px;box-shadow:0 0 0 5px #123d24}
+main:focus,h1:focus{outline:none;box-shadow:none}
+.snd.pz{top:calc(env(safe-area-inset-top,0px) + 140px)}
+@media(prefers-reduced-motion:reduce){.snd{display:none}}
+.acc{max-width:820px}.acc h2{font-size:clamp(24px,3vw,32px);margin:36px 0 12px}.acc ul{padding-inline-start:22px;margin:0 0 12px}.acc li{margin-bottom:6px}
+.fill-in{background:#fff3c4;padding:0 4px;border-radius:3px}
+footer .flinks a{color:#fff}
+</style>
+
+
+<a class="skip" href="#main" id="skip" data-en="Skip to main content">דילוג לתוכן הראשי</a>
+<header id="hdr"><nav class="nav">
+  <a class="brand" href="#home"><img src="media/logo-color.png" alt=""><span>FERTILIZER RESEARCH</span></a>
+  <div class="tabs" id="tabs">
+    <a href="#home" data-en="Home">ראשי</a>
+    <a href="#labs" data-en="About us">מי אנחנו</a>
+    <a href="#capabilities" data-en="Capabilities">יכולות</a>
+    <a href="#projects" data-en="Projects">פרויקטים</a>
+    <a href="#contact" data-en="Contact">צור קשר</a>
+  </div>
+  <button class="lang" id="lang" type="button" lang="en" aria-label="Switch to English">EN</button>
+  <a class="start" href="#contact" data-en="Start a project">התחלת פרויקט</a>
+  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="tabs" data-en="Menu">תפריט</button>
+</nav></header>
+
+<main id="main" tabindex="-1">
+<!-- HOME -->
+<section class="page" id="p-home">
+  <div class="ph vid"><video id="hv" src="media/hero.mp4" poster="media/hero.jpg" autoplay muted loop playsinline></video><button id="snd" class="snd" type="button"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h4l5-4v14l-5-4H4z"/><path id="w1" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path id="x1" d="M16 9l6 6M22 9l-6 6"/></svg><span data-en="Sound on">הפעלת קול</span></button><button id="pz" class="snd pz" type="button"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path id="pzp" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><span data-en="Pause video">עצירת וידאו</span></button></div>
+  <div class="band intro"><div class="wrap">
+    <div class="kick" data-en="Applied R&amp;D for fertilizers, acids and minerals">מו״פ יישומי לדשנים, חומצות ומינרלים</div>
+    <h1 tabindex="-1" data-en="Where mineral innovation becomes industrial reality.">כאן חדשנות מינרלית הופכת למציאות תעשייתית.</h1>
+    <p data-en="An applied R&amp;D group with decades of hands-on experience in chemical industry operations and innovation. We develop advanced, science-driven solutions for fertilizer and acid production, from lab scale through pilot validation to industrial readiness.">קבוצת מו״פ יישומי עם עשרות שנות ניסיון מעשי בתפעול ובחדשנות בתעשייה הכימית. אנחנו מפתחים פתרונות מתקדמים, מבוססי מדע, לייצור דשנים וחומצות, מקנה מידה מעבדתי, דרך אימות בפיילוט, ועד מוכנות ליישום תעשייתי.</p>
+    <div class="links"><a href="#contact" data-en="Discuss a challenge">ספרו לנו על האתגר</a><a href="#projects" data-en="See the projects">לפרויקטים</a></div>
+  </div></div>
+  <div class="band"><div class="wrap split">
+    <h2 data-en="The strategic bridge between complex mineral research and industrial success.">הגשר האסטרטגי בין מחקר מינרלי מורכב להצלחה תעשייתית.</h2>
+    <div>
+      <p class="lead" data-en="Drawing on extensive senior expertise across the value chain, we help you optimize efficiency, improve yields and scale operations from the lab to the plant with confidence.">בזכות מומחיות בכירה ורחבה לאורך כל שרשרת הערך, אנחנו עוזרים לכם לייעל, לשפר תפוקות ולהעביר תהליכים מהמעבדה למפעל בביטחון.</p>
+      <p class="mute" data-en="We specialize in novel, sustainable processes, and advance efficiency and circular-economy solutions across the value chain, for fertilizer producers, chemical companies in Israel and abroad, and research institutions.">אנחנו מתמחים בתהליכים חדשניים ובני־קיימא, ומקדמים פתרונות של התייעלות וכלכלה מעגלית לאורך שרשרת הערך, עבור יצרני דשנים, חברות כימיה בישראל ובחו״ל וגופי מחקר.</p>
+      <div class="links"><a href="#capabilities" data-en="All capabilities">לכל היכולות</a></div>
+    </div>
+  </div></div>
+  <div class="band dark"><div class="wrap">
+    <h2 data-en="Lab, pilot and plant: solutions across the value chain.">מעבדה, פיילוט ומפעל: פתרונות לאורך כל שרשרת הערך.</h2>
+    <div class="steps" style="border-color:#8fd39a" id="stepsHome"></div>
+  </div></div>
+</section>
+
+<!-- CAPABILITIES -->
+<section class="page" id="p-capabilities">
+  <div class="ph short"><img src="media/caps-hero.jpg" alt="הכימאים שלנו בעבודה במעבדת מחקר דשנים" data-alt-en="Our chemists at work in the Fertilizer Research lab"><div class="wrap band">
+    <div class="kick" data-en="Capabilities">יכולות</div>
+    <h1 tabindex="-1" data-en="Core expertise.">תחומי המומחיות שלנו.</h1>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <div class="rows" id="caps"></div>
+    <h2 style="margin-top:72px" data-en="How a project runs">איך פרויקט מתנהל</h2>
+    <div class="steps" id="stepsCap"></div>
+  </div></div>
+</section>
+
+<!-- PROJECTS -->
+<section class="page" id="p-projects">
+  <div class="ph short"><img src="media/pilot.jpg" alt=""><div class="wrap band">
+    <div class="kick" data-en="Projects">פרויקטים</div>
+    <h1 tabindex="-1" data-en="Selected projects, from the lab to the plant.">פרויקטים נבחרים, מהמעבדה ועד המפעל.</h1>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <div class="chips" id="chips"></div>
+    <div id="projList" class="pgrid"></div>
+  </div></div>
+</section>
+
+<!-- LABS -->
+<section class="page" id="p-labs">
+  <div class="ph short"><img src="media/lab-setup.jpg" alt=""><div class="wrap band">
+    <div class="kick" data-en="About us">מי אנחנו</div>
+    <h1 tabindex="-1" data-en="Our own labs. Our own team.">מעבדות משלנו. צוות משלנו.</h1>
+  </div></div>
+  <div class="band"><div class="wrap split">
+    <div><h2 data-en="An integrated team, with many years in industry and in the lab.">צוות משולב, עם שנים רבות בתעשייה ובמעבדות.</h2>
+    <img src="media/team-wall.jpg" alt="צוות מחקר דשנים במשרדי החברה" data-alt-en="The Fertilizer Research team at the company offices" style="width:100%;display:block;border-radius:8px;margin-top:20px"></div>
+    <div><p class="lead" data-en="Engineers, chemists and researchers with extensive managerial and professional experience in the chemical industry and in research labs. We combine plant know-how with lab science, and work in our own labs and alongside clients at their plants, from the first experiment through pilot and start-up.">מהנדסים, כימאים וחוקרים עם ניסיון ניהולי ומקצועי עשיר בתעשייה הכימית ובמעבדות מחקר. אנחנו משלבים ידע מהמפעל עם מדע מהמעבדה, ועובדים במעבדות שלנו ולצד הלקוחות במפעלים שלהם, מהניסוי הראשון ועד הפיילוט וההפעלה.</p>
+    <p class="mute" data-en="Our lab holds a wide range of experimental and analytical equipment for different needs, including batch, semi-batch and continuous systems and custom-built equipment.">במעבדה שלנו מגוון רחב של ציוד ניסויי ואנליטי לצרכים שונים, כולל מערכות לניסויים מנתיים, חצי מנתיים ורציפים, וציוד מותאם אישית.</p></div>
+  </div>
+  <div class="wrap" style="margin-top:72px">
+    <h2 class="ctr" data-en="The team">הצוות</h2>
+    <div class="people lead1" id="lead"></div>
+    <div class="people" id="team"></div>
+    <h2 class="ctr" style="margin-top:64px" data-en="In-house specialists">מומחים בכירים</h2>
+    <div class="people" id="advisors"></div>
+  </div>
+  <div class="wrap" style="margin-top:72px">
+    <h2 class="ctr" data-en="Lab equipment">הציוד במעבדה</h2>
+    <div class="steps eq5">
+      <div><b data-en="Batch experiments">ניסויים מנתיים</b><span data-en="Jacketed reactors with heating and stirring, for testing chemistry and process conditions.">ריאקטורים עם מעטפת חימום וערבול, לבחינת הכימיה ותנאי התהליך.</span></div>
+      <div><b data-en="Semi-batch experiments">ניסויים חצי מנתיים</b><span data-en="Controlled feeding of materials during the run, with precise dosing pumps.">הזנה מבוקרת של חומרים במהלך הניסוי, באמצעות משאבות מינון מדויקות.</span></div>
+      <div><b data-en="Process and separation systems">מערכות תהליך והפרדה</b><span data-en="Continuous reactors, columns and ion exchangers, several types of filtration equipment, vacuum pumps, stirrers, a crystallization system and more.">ריאקטורים רציפים, קולונות ומחליפי יונים, ציוד סינון מכמה סוגים, משאבות ואקום, בוחשים, מערכת גיבוש ועוד.</span></div>
+      <div><b data-en="Analytical equipment">ציוד אנליטי</b><span data-en="Titrators, a spectrophotometer and ion analyzers, for analyzing raw materials, products and experiment results.">מכשירי טיטרציה, ספקטרופוטומטר ויון אנלייזרים, לאנליזה של חומרי גלם, מוצרים ותוצאות ניסויים.</span></div>
+      <div><b data-en="Custom equipment">ציוד מותאם אישית</b><span data-en="Set-ups we design and build around each project's needs.">מערכות שאנחנו מתכננים ובונים בהתאם לצרכי הפרויקט.</span></div>
+    </div>
+    <div class="eqg">
+      <img src="media/eq1.jpg" alt="מאייד סיבובי" data-alt-en="Rotary evaporator">
+      <img src="media/eq2.jpg" alt="צנטריפוגה מעבדתית" data-alt-en="Laboratory centrifuge">
+      <img src="media/eq3.jpg" alt="מערך ריאקטור עם בוחש עילי" data-alt-en="Reactor set-up with overhead stirrer">
+      <img class="wide" src="media/titration.jpg" alt="עמדת טיטרציה ומדידת pH במעבדה" data-alt-en="Titration and pH measurement bench in the lab">
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:72px"><h2 class="ctr" data-en="In the lab and in the field">במעבדה ובשטח</h2></div>
+  <div class="wrap gal" style="margin-top:12px">
+    <img class="wide" src="media/team.jpg" alt="צוות מחקר דשנים" data-alt-en="The Fertilizer Research team">
+    <img src="media/g2.jpg" alt="ישיבת צוות" data-alt-en="Team meeting">
+    <img src="media/team-lab.jpg" alt="הצוות במעבדה" data-alt-en="Team in the laboratory">
+    <img src="media/plant-site.jpg" alt="הצוות באתר תעשייתי" data-alt-en="Team on an industrial site">
+    <img src="media/office.jpg" alt="המשרדים" data-alt-en="Offices">
+    <img class="wide tall2" src="media/g1.jpg" alt="ארוחת צוות עם אורחים" data-alt-en="Team dinner with guests">
+    <img src="media/g3.jpg" alt="אירוע צוות" data-alt-en="Team event">
+    <img class="fill" src="media/team-toast.jpg" alt="צוות מחקר דשנים חוגג במשרד" data-alt-en="The Fertilizer Research team celebrating at the office">
+  </div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="page" id="p-contact" style="background:var(--wood)">
+  <div class="ph short"><img src="media/team-bw.jpg" alt=""><div class="wrap band">
+    <div class="kick" data-en="Contact">צור קשר</div>
+    <h1 tabindex="-1" data-en="Let&#39;s get to know your challenge.">בואו נכיר את האתגר שלכם.</h1>
+  </div></div>
+  <div class="band"><div class="wrap split">
+    <div>
+      <p class="lead" data-en="Tell us what you are trying to solve. We will get back to you soon.">ספרו לנו מה אתם מנסים לפתור, ונחזור אליכם בהקדם.</p>
+      <p><b data-en="Yakov Kahlon, Owner and Founder">יעקב כחלון, בעלים ומייסד</b><br><a href="mailto:FR-office@fert-res.com" dir="ltr">FR-office@fert-res.com</a><br><a href="tel:+972524708731" dir="ltr">+972-52-4708731</a></p>
+      <p class="note" data-en="Demo: the form is not connected yet.">בדמו: הטופס עדיין לא מחובר.</p>
+    </div>
+    <form id="f">
+      <label><span data-en="Name">שם</span><input id="n" required autocomplete="name"></label>
+      <label><span data-en="Company">חברה</span><input id="c" autocomplete="organization"></label>
+      <label class="full"><span data-en="Email">אימייל</span><input id="e" type="email" required autocomplete="email"></label>
+      <label class="full"><span data-en="The challenge">האתגר</span><textarea id="m"></textarea></label>
+      <button class="send" type="submit" data-en="Send">שליחה</button>
+      <div class="full" role="status"><div class="ok" id="ok" hidden data-en="Thanks! In the live site this will reach our inbox.">תודה! באתר האמיתי ההודעה תגיע לתיבת המייל שלנו.</div></div>
+    </form>
+  </div></div>
+</section>
+
+<!-- ACCESSIBILITY STATEMENT -->
+<section class="page" id="p-access">
+  <div class="ph short" style="min-height:min(40svh,340px)"><div class="wrap band">
+    <div class="kick" data-en="Accessibility">נגישות</div>
+    <h1 tabindex="-1" data-en="Accessibility statement">הצהרת נגישות</h1>
+  </div></div>
+  <div class="band"><div class="wrap acc">
+    <p class="lead" data-en="Fertilizer Research sees great importance in making its website accessible to everyone, including people with disabilities. We have invested effort so that the site is convenient, clear and usable for all visitors.">מחקר דשנים רואה חשיבות רבה בהנגשת האתר לכלל הציבור, כולל אנשים עם מוגבלות. השקענו מאמצים כדי שהאתר יהיה נוח, ברור ושמיש לכל הגולשים והגולשות.</p>
+    <h2 data-en="Accessibility level">רמת הנגישות</h2>
+    <p data-en="The site was adapted according to the Equal Rights for Persons with Disabilities (Accessibility Adjustments to Service) Regulations, 5773-2013, and Israeli Standard IS 5568, which is based on the WCAG 2.0 guidelines, at level AA.">האתר הותאם לפי תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע״ג-2013, ולפי התקן הישראלי ת״י 5568, המבוסס על הנחיות WCAG 2.0, ברמה AA.</p>
+    <h2 data-en="What we did">מה עשינו באתר</h2>
+    <ul>
+      <li data-en="Full keyboard navigation, with a clearly visible focus indicator and a &quot;Skip to main content&quot; link.">ניווט מלא באמצעות המקלדת, עם סימון פוקוס ברור וקישור ״דילוג לתוכן הראשי״.</li>
+      <li data-en="A clear structure of headings, menus and pages, and a page title that changes with each page.">מבנה ברור של כותרות, תפריטים ועמודים, וכותרת חלון שמתעדכנת בכל עמוד.</li>
+      <li data-en="Text alternatives for meaningful images, in Hebrew and in English.">טקסט חלופי לתמונות בעלות משמעות, בעברית ובאנגלית.</li>
+      <li data-en="Sufficient color contrast between text and background.">ניגודיות צבעים מספקת בין טקסט לרקע.</li>
+      <li data-en="Videos start muted, and can be paused and played; the home page video has a pause button.">סרטוני האתר מתחילים ללא קול וניתן לעצור ולהפעיל אותם; בסרטון בעמוד הראשי יש כפתור עצירה.</li>
+      <li data-en="For users who chose reduced motion in their system settings, the background video does not play.">למשתמשים שבחרו בהגדרות המערכת להפחית תנועה, סרטון הרקע אינו מוצג.</li>
+      <li data-en="Text can be enlarged up to 200% with the browser zoom, without loss of content; the site adapts to mobile phones.">ניתן להגדיל את הטקסט עד 200% באמצעות הגדלת הדפדפן בלי לאבד תוכן, והאתר מותאם לטלפונים ניידים.</li>
+      <li data-en="Form fields have labels, and required fields are marked for assistive technology.">לשדות בטופס יש תוויות, ושדות החובה מסומנים לטכנולוגיות מסייעות.</li>
+      <li data-en="The site is available in Hebrew and in English, and the page language is declared for screen readers.">האתר זמין בעברית ובאנגלית, ושפת העמוד מוגדרת עבור קוראי מסך.</li>
+    </ul>
+    <p data-en="The site was tested on up-to-date versions of Chrome, Edge, Firefox and Safari, on computers and mobile phones, and with automated accessibility checking tools.">האתר נבדק בגרסאות עדכניות של הדפדפנים Chrome, Edge, Firefox ו-Safari, במחשב ובטלפון הנייד, ובכלי בדיקת נגישות אוטומטיים.</p>
+    <h2 data-en="Known limitations">הסתייגות</h2>
+    <p data-en="Despite our efforts, some pages or content may not yet be fully accessible. Some videos show industrial processes without speech. If you find a problem, we will be glad to hear about it and fix it.">למרות מאמצינו, ייתכן שיימצאו בעמודים או בתכנים מסוימים רכיבים שעדיין אינם נגישים במלואם. חלק מהסרטונים מציגים תהליכים תעשייתיים ללא דיבור. אם נתקלתם בבעיה, נשמח לשמוע ולתקן.</p>
+    <h2 data-en="Accessibility coordinator">רכז/ת נגישות</h2>
+    <p data-en="For questions, accessibility problems, or a request for information in an accessible format, please contact us:">לשאלות, לדיווח על בעיית נגישות או לבקשת מידע בפורמט נגיש, אפשר לפנות אלינו:</p>
+    <p><b data-en="Oriya Belous Maruani">אוריה בלואוס מראואני</b><br>
+      <span data-en="Email:">אימייל:</span> <a href="mailto:FR-office@fert-res.com" dir="ltr">FR-office@fert-res.com</a><br>
+      <span data-en="Phone:">טלפון:</span> <a href="tel:+972506686191" dir="ltr">+972-50-6686191</a></p>
+    <p data-en="We will do our best to reply within a reasonable time.">נשתדל להשיב בתוך זמן סביר.</p>
+    <h2 data-en="Accessibility of our offices">נגישות המשרדים</h2>
+    <p data-en="We welcome clients at our offices. The offices are accessible, with an elevator.">אנחנו מקבלים לקוחות במשרדי החברה. המשרדים מונגשים, וישנה מעלית.</p>
+    <p class="note" data-en="Statement last updated: December 2026.">הצהרת הנגישות עודכנה לאחרונה: דצמבר 2026.</p>
+  </div></div>
+</section>
+
+</main>
+
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <img src="media/logo-light.png" alt="" style="width:54px;height:54px">
+  <span data-en="Where industrial experience meets applied research.">כשניסיון תעשייתי פוגש מחקר יישומי.</span>
+  <span class="flinks"><a href="#access" data-en="Accessibility statement">הצהרת נגישות</a> · © 2026 Fertilizer Research</span>
+</div></footer>
+
+<script>{
+const caps=[
+  ['ייצור דשנים וחומצות','Fertilizer and acid production','פיתוח תהליכים לייצור דשנים, חומצה זרחתית וחומצה זרחתית מטוהרת, כולל ייצור מחומרי גלם בדרגה נמוכה.','Process development for fertilizers, phosphoric acid and purified phosphoric acid, including production from low-grade raw materials.','דשנים','FERTILIZERS'],
+  ['העשרת פוספט ואשלג','Phosphate and potash beneficiation','העשרת פוספט ואשלג בשיטת פלוטציה.','Phosphate and potash beneficiation by flotation.','העשרה','BENEFICIATION'],
+  ['טיפול בפסולת וכלכלה מעגלית','Waste treatment and circular economy','טיפול בפסולת ובזרמים מורכבים והשבת ערך מתוצרי לוואי.','Treating waste and complex streams, and recovering value from by-products.','קיימות','SUSTAINABILITY'],
+  ['פיתוח תהליכי ייצור חדשים למוצרים קיימים','New production processes for existing products','תהליכים חלופיים לייצור מוצרים קיימים, בעלות נמוכה יותר, מחומרי גלם אחרים או באיכות גבוהה יותר.','Alternative routes to existing products: at lower cost, from different raw materials or at higher quality.','פיתוח','DEVELOPMENT'],
+  ['גמלון וגמדון','Scale-up and scale-down','מעבר בין קנה מידה מעבדתי, פיילוט ויישום תעשייתי, בשני הכיוונים.','Moving between lab, pilot and industrial scale, in both directions.','סקאלה','SCALE'],
+  ['אופטימיזציה של תהליכים','Process optimization','שיפור תהליכים קיימים ביעילות, במצוינות ובאמינות.','Improving existing processes for efficiency, excellence and reliability.','תפעול','OPERATIONS'],
+  ['סקרי סיכונים','Risk assessment','זיהוי מקורות סיכון במפעלים קיימים וסקר סיכונים בשלבי הקמה.','Identifying risk sources in operating plants, and risk surveys during plant construction.','בטיחות','SAFETY'],
+  ['שיפור תפוקה, איכות והסרת צווארי בקבוק','Yield, quality and debottlenecking','הגדלת תפוקות ושיפור איכות המוצר, זיהוי צווארי בקבוק בתהליך והורדת עלויות ייצור.','Raising yields and product quality, finding process bottlenecks and cutting production costs.','תפעול','OPERATIONS'],
+  ['פתרונות חדשניים בהתאמה אישית','Tailored innovative solutions','פתרונות שנבנים סביב האתגר הספציפי של הלקוח.','Solutions built around each client\'s specific challenge.','חדשנות','INNOVATION'],
+  ['טכנולוגיות גיבוש','Crystallization technologies','תכנון ושיפור תהליכי גיבוש לטוהר ולאיכות מוצר.','Designing and improving crystallization for product purity and quality.','טכנולוגיה','TECHNOLOGY'],
+  ['חילוף יונים','Ion exchange technology','הפרדה, טיהור והשבה באמצעות חילוף יונים.','Separation, purification and recovery by ion exchange.','טכנולוגיה','TECHNOLOGY'],
+  ['תהליכי גיוש','Caking processes','חקר תהליכי גיוש במפעל היצרן, לצד מחקר וניסויים במעבדה, לאיתור הגורמים לגיוש.','Investigating caking at the producer\'s plant, together with lab research and testing, to find its root causes.','מוצר','PRODUCT'],
+  ['מיצוי וטכנולוגיות הפרדה','Extraction and separation technologies','תהליכי מיצוי למתכות וטיהור חומצות, כולל מיצוי נוזל–נוזל (LLE).','Extraction processes for metals and acid purification, including liquid–liquid extraction (LLE).','טכנולוגיה','TECHNOLOGY']];
+const sil='<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8.5" r="4.2"/><path d="M3.5 22c.8-4.6 4.2-7.3 8.5-7.3s7.7 2.7 8.5 7.3z"/></svg>';
+const P=(img,he,en)=>({img:'media/'+img+'.jpg',he,en});
+const lead=[P('yakov',['יעקב כחלון, <bdi>M.Sc.</bdi>','בעלים ומייסד','30 שנות ניסיון ניהולי בתעשייה הכימית. לשעבר סמנכ״ל גלובלי של חטיבת הפוספטים ב-ICL ומנכ״ל רותם אמפרט.'],['Yakov Kahlon, M.Sc.','Owner and Founder','30 years of executive experience in the chemicals industry. Former global EVP of the ICL Phosphates division and CEO of Rotem Amfert.'])];
+const team=[
+ P('yael',['יעל חורב, <bdi>M.Sc.</bdi>','מנכ״לית','14 שנות ניסיון בתעשייה הכימית, בהן מהנדסת מו״פ בכירה ב-ICL רותם. מומחית בתכנון תהליכים, הגדלת סקאלה וניהול פרויקטים.'],['Yael Horev, M.Sc.','CEO','14 years in the chemical industry, including senior R&amp;D engineer at ICL Rotem. Expert in process design, scale-up and project management.']),
+ P('elroei',['ד״ר אלרואי דוד','סמנכ״ל טכנולוגיות (CTO)','18 שנות ניסיון, לשעבר מנהל מחלקת טכנולוגיה ופיתוח ב-ICL רותם. מומחה לחומצה זרחתית וגופריתית ולדשנים מסיסים ומיוחדים.'],['Elroei David, Ph.D.','CTO','18 years of experience, formerly head of Technology &amp; Development at ICL Rotem. Expert in phosphoric and sulfuric acid and in soluble and specialty fertilizers.']),
+ P('oriya',['ד״ר אוריה בלוס מרואני','ראש מעבדה וחוקרת','דוקטורט בכימיה והנדסה ביו-רפואית ותואר ראשון בהנדסה כימית. ניסיון בכימיה אנליטית, אלקטרוכימיה וסינתזה.'],['Oriya Belous Maruani, Ph.D.','Lab Head and Researcher','Ph.D. in Chemistry and Biomedical Engineering, B.Sc. in Chemical Engineering. Experienced in analytical chemistry, electrochemistry and synthesis.']),
+ P('karin',['קרין זרניצקי, <bdi>M.Sc.</bdi>','כימאית מעבדה','מחקר מעבדה ותכנון ניסויים. רקע בביוכימיה, ביולוגיה מולקולרית, מיקרוסקופיה מתקדמת וניתוח נתונים.'],['Karin Zarnitzki, M.Sc.','Lab Chemist','Laboratory research and experimental design. Background in biochemistry, molecular biology, advanced microscopy and data analysis.'])];
+const advisors=[
+ P('uri',['ד״ר אורי ששון-כהן','יועץ חומצה זרחתית','למעלה מ-40 שנות ניסיון, לשעבר מהנדס תהליכים ראשי ב-ICL רותם. מומחה בעל שם עולמי לתהליכי חומצה זרחתית וגופריתית.'],['Uri Sasson-Cohen, Ph.D.','Phosphoric acid advisor','Over 40 years of experience, formerly Chief Process Engineer at ICL Rotem. A world-renowned expert in phosphoric and sulfuric acid processes.']),
+ P('josef',['ד״ר יוסף לטי','יועץ אשלג','למעלה מ-40 שנות ניסיון, לשעבר הכימאי הראשי ב-ICL ים המלח. מומחה עולמי לאשלג ולהעשרת עפרות, יועץ לחברות כרייה מובילות.'],['Josef Lati, Ph.D.','Potash advisor','Over 40 years of experience, formerly Chief Chemist at ICL Dead Sea. A world-class potash and ore beneficiation expert, advising leading mining companies.']),
+ P('david',['דוד שטרית, <bdi>M.Sc.</bdi>','יועץ כרייה והעשרה','למעלה מ-40 שנות ניסיון, לשעבר מנהל הכרייה וההעשרה ב-ICL רותם. מומחה בגאולוגיה ובהתאמת פוספטים לייצור חומצה זרחתית.'],['David Shitrit, M.Sc.','Mining and beneficiation advisor','Over 40 years of experience, formerly Mining and Beneficiation Manager at ICL Rotem. Expert in geology and in adapting phosphates for phosphoric acid.']),
+ P('reuven',['ראובן שלזינגר, <bdi>B.Sc.</bdi>','יועץ העשרת פוספטים','למעלה מ-40 שנות ניסיון בהעשרת פוספטים, לשעבר חוקר ומהנדס העשרה ב-ICL רותם. מתמחה בהתאמת תהליכי העשרה לייצור חומצה זרחתית.'],['Reuven Shlezinger, B.Sc.','Phosphate beneficiation advisor','Over 40 years in phosphate beneficiation, formerly beneficiation researcher and engineer at ICL Rotem. Specializes in adapting beneficiation for phosphoric acid.'])];
+const homeAreas=[['פיתוח תהליכים ומוצרים','Process and product development','פיתוח תהליכים חדשים ותהליכי ייצור חלופיים למוצרים קיימים, מהמעבדה ועד הפיילוט.','New processes and alternative production routes for existing products, from the lab to the pilot.'],
+ ['שיפור מפעלים קיימים','Improving existing plants','אופטימיזציה, שיפור תפוקה ואיכות והסרת צווארי בקבוק.','Optimization, higher yield and quality, and debottlenecking.'],
+ ['קיימות וכלכלה מעגלית','Sustainability and circular economy','טיפול בפסולת ובזרמים מורכבים והשבת ערך מתוצרי לוואי.','Treating waste and complex streams, and recovering value from by-products.'],
+ ['גמלון, גמדון ובטיחות','Scale-up, scale-down and safety','מעבר בין קני מידה, סקרי סיכונים וליווי בשלבי הקמה.','Moving between scales, risk surveys and support during plant construction.']];
+const steps=[['הבעיה והכימיה','Problem and chemistry','מבינים את האתגר ובונים את הבסיס הכימי.','Understanding the challenge and building the chemistry.'],
+ ['קנה מידה מעבדתי','Lab scale','ניסויי מעבדה ומערכות רציפות בקנה מידה מעבדתי.','Lab work and continuous bench-scale systems.'],
+ ['אימות בפיילוט','Pilot validation','הפעלת התהליך על חומר אמיתי, בשטח.','Running the process on real feed, on site.'],
+ ['מוכנות תעשייתית','Industrial readiness','הגדלת סקאלה והעברה לייצור לצד הלקוח.','Scale-up and handover to production with the client.']];
+const R=(cat,v,he,en)=>({cat,v,he,en});
+const projs=[
+ R('fert','img:p1',['ליווי הנדסי וניהול פרויקט הקמת מפעל להשבחת פוספט','קזחסטן','ליווי הנדסי, סקר סיכונים וניהול פרויקט לאורך הקמתו של מפעל להשבחת פוספט.'],['Engineering support and project management for a phosphate upgrading plant','Kazakhstan','Engineering support, risk survey and project management throughout the construction of a phosphate upgrading plant.']),
+ R('fert','img:p2',['מיני-פיילוט רציף לחומצה זרחתית','ישראל–רוסיה','הפעלת מיני-פיילוט רציף לייצור חומצה זרחתית מ-DCP, בתנאי המיהידרט ודיהידרט.'],['Continuous phosphoric acid mini-pilot','Israel–Russia','Running a continuous mini-pilot that produces phosphoric acid from DCP under hemihydrate and dihydrate conditions.']),
+ R('fert','img:lle',['ייצור חומצה זרחתית לבנה ב-LLE','רוסיה','פיתוח תהליך לייצור חומצה לבנה במיצוי נוזל-נוזל (LLE), כולל בחירת ממסים, התאמת שלבי הטיפול המקדים ותכנון פיילוט.'],['White phosphoric acid by LLE','Russia','Developing a liquid–liquid extraction (LLE) process for white acid, including solvent selection, adapting the pre-treatment steps and pilot design.']),
+ R('fert','img:p4',['בחינת סלע פוספט חדש לייצור חומצה','פרו–ישראל','בחינת התאמתו של סלע פוספט חדש לייצור חומצה זרחתית, באמצעות בדיקות ריאקטיביות, ניבוי אתגרים תפעוליים וקביעת פרמטרים תהליכיים.'],['Testing a new phosphate rock for acid production','Peru–Israel','Assessing a new phosphate rock for phosphoric acid production through reactivity tests, forecasting operational challenges and setting process parameters.']),
+ R('fert','loop:map',['MAP מסיס מחומצה ירוקה','רוסיה','פיתוח תהליך ייחודי לייצור MAP מסיס במים (MAPws) מחומצה ירוקה.'],['Water-soluble MAP from green acid','Russia','A unique process for producing water-soluble MAP (MAPws) from green acid.']),
+ R('fert','img:p6',['תהליך חדשני לייצור MKP','רוסיה–ישראל','פיתוח תהליך חדשני לייצור MKP מ-DCP ומ-SOP.'],['A novel MKP process','Russia–Israel','A novel process for producing MKP from DCP and SOP.']),
+ R('fert','img:p7',['מפעל דואלי ל-MAP ו-MKP','פיתוח פנימי','פיתוח תהליך ייחודי למפעל אחד שמייצר MAP או MKP בהתאם לדרישה.'],['Dual MAP and MKP plant','In-house development','A unique process for a single plant that produces MAP or MKP on demand.']),
+ R('fert','img:ppa',['חומצה מטוהרת ללא ממסים','פיתוח פנימי','פיתוח דרך ייחודית לייצור חומצה מטוהרת ללא שימוש בממסים.'],['Solvent-free purified acid','In-house development','A unique route to purified acid without the use of solvents.']),
+ R('fert','img:brazil',['ליווי ייצור עד שיא תפוקה','ברזיל','ליווי תהליכי וניהולי בשטח של ייצור דשנים, עד להגעה לשיא ייצור.'],['Fertilizer production to record output','Brazil','Hands-on process and management support for fertilizer production on site, up to a record production level.']),
+ R('min','img:potash',['העשרת אשלג אופטימלית','רוסיה','איתור תהליכי העשרה אופטימליים לאשלג, תוך השוואה בין פלוטציה לבין העשרה בגיבוש.'],['Optimal potash beneficiation','Russia','Identifying optimal potash beneficiation routes, comparing flotation with crystallization-based beneficiation.']),
+ R('min','img:quartz',['שיפור תהליכי מינרלים','רוסיה','שיפור תהליכים ואיתור צווארי בקבוק בעיבוד מינרלים.'],['Mineral process improvement','Russia','Improving mineral processing and identifying bottlenecks.']),
+ R('waste','img:phosphogypsum',['מוצרים ברי מכירה מפוספוגבס','פיתוח פנימי','פיתוח תהליך שהופך פוספוגבס למוצרים ברי מכירה, ברוח הכלכלה המעגלית.'],['Marketable products from phosphogypsum','In-house development','A circular-economy process that turns phosphogypsum into marketable products.']),
+ R('waste','pilot',['טיפול בפסולת עתירת סולפידים','ישראל','פיתוח טיפול בזרם פסולת עם ריכוז סולפידים גבוה, מהמעבדה ועד פיילוט רציף.'],['High-sulfide waste treatment','Israel','Treating a waste stream with high sulfide levels, from lab work to a continuous pilot.']),
+ R('waste','img:evaporation',['שיפור איוד זרמי פסולת','ישראל','מחקר כימי, פיזיקלי והנדסי לשיפור האיוד של זרמי פסולת.'],['Better evaporation of waste streams','Israel','Chemical, physical and engineering research to improve the evaporation of waste streams.']),
+ R('waste','sulfur',['השבת חומר גלם','פיתוח פנימי','השבה של חומר גלם שאובד בתהליך העיבוד, לצד טיפול בפסולת.'],['Raw material recovery','In-house development','Recovering raw material lost during processing, together with waste treatment.']),
+ R('ops','img:sulfur-pile',['ניהול כלכלי ובטיחותי של מאגרי גופרית','רוסיה וקזחסטן','ניהול מאגרי גופרית בכמה אתרים, שכלל ביקורים, קבלת דיווחים מהמפעלים, סקר סיכונים והערכה כלכלית, למניעת איבודי חומר ואירועי בטיחות.'],['Economic and safe sulfur stockpile management','Russia and Kazakhstan','Managing sulfur stockpiles across several sites, including site visits, reports from the plants, a risk survey and an economic assessment, to prevent material losses and safety incidents.']),
+ R('ops','img:lowgrade2',['סימולציית ייצור חומצה זרחתית מסלעים נחותים','פיתוח פנימי','סימולציה לייצור חומצה זרחתית מסוגים שונים של סלע פוספט, כולל תכנון ניסויים (DOE).'],['Simulating phosphoric acid from low-grade rock','In-house development','Simulating phosphoric acid production from different phosphate rocks, including design of experiments (DOE).']),
+ R('ops','img:kcl',['שיפור ניצולת בייצור KCl','רוסיה','ייעוץ תהליכי וביקור במפעל לזיהוי צווארי בקבוק ושיפור הניצולת בייצור KCl.'],['Higher KCl yield','Russia','Process consulting and a plant visit to identify bottlenecks and raise KCl production yield.']),
+ R('ops','img:lithuania',['שיפור ניצולת וצווארי בקבוק','ליטא','ביקור במפעל, זיהוי צווארי בקבוק ושיפור הניצולת התהליכית.'],['Yield and debottlenecking','Lithuania','A plant visit to identify bottlenecks and improve process yield.']),
+ R('tech','img:sulfuric',['שימושים חדשים לעודפי חומצה גופרתית','רוסיה–ישראל','סדנת סיעור מוחין במשרדינו, יחד עם נציגי הלקוח, לאיתור שימושים חדשים לעודפי חומצה גופרתית.'],['New uses for surplus sulfuric acid','Russia–Israel','A brainstorming workshop at our offices with the client\'s representatives, to find new uses for surplus sulfuric acid.']),
+ R('tech','img:sop',['ייצור SOP בתהליך חילוף יונים','אוזבקיסטן','תכנון תהליך לייצור דשן SOP בטכנולוגיה חלופית של חילוף יונים, כולל בדיקת היתכנות במעבדתנו.'],['SOP production by ion exchange','Uzbekistan','Designing a process for SOP fertilizer using an alternative ion-exchange technology, including a feasibility study in our lab.']),
+ R('tech','img:lithium',['הפקת ליתיום מתמלחות','ישראל','הפקת ליתיום ומתכות יקרות נוספות מתמלחות.'],['Lithium extraction from brines','Israel','Recovering lithium and other valuable metals from brines.'])];
+const cats=[['all','הכל','All'],['fert','דשנים וחומצות','Fertilizers and acids'],['min','מינרלים','Minerals'],['waste','פסולת וכלכלה מעגלית','Waste and circular economy'],['ops','תפעול ובטיחות','Operations and safety'],['tech','טכנולוגיות וחדשנות','Technology and innovation']];
+const slot='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="M4 17l5-4 4 3 3-2 4 3"/></svg>';
+const root=document.documentElement;let L='he',cat='all';
+const esc=s=>s;
+function render(){
+  const e=L==='en';
+  document.getElementById('caps').innerHTML=caps.map((c,i)=>`<div class="row"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${e?c[1]:c[0]}</h3><p>${e?c[3]:c[2]}</p><span class="tag">${e?c[5]:c[4]}</span></div>`).join('');
+  const st=steps.map(s=>`<div><b>${e?s[1]:s[0]}</b><span>${e?s[3]:s[2]}</span></div>`).join('');
+  document.getElementById('stepsHome').innerHTML=homeAreas.map(s=>`<div><b>${e?s[1]:s[0]}</b><span>${e?s[3]:s[2]}</span></div>`).join('');document.getElementById('stepsCap').innerHTML=st;
+  const pp=a=>a.map(x=>{const t=e?x.en:x.he;return `<div class="person ${x.ph===2?'ghost':''}"><div class="ph0">${x.img?`<img src="${x.img}" alt="${t[0].replace(/<[^>]+>/g,'')}">`:sil}</div><h3>${t[0]}</h3><div class="role">${t[1]}</div><p${x.ph===1?' style="color:#a59c8c"':''}>${t[2]}</p></div>`}).join('');
+  document.getElementById('lead').innerHTML=pp(lead);document.getElementById('team').innerHTML=pp(team);document.getElementById('advisors').innerHTML=pp(advisors);
+  document.getElementById('chips').innerHTML=cats.map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]===cat}" class="${c[0]===cat?'on':''}">${e?c[2]:c[1]}</button>`).join('');
+  const cn=Object.fromEntries(cats.map(c=>[c[0],e?c[2]:c[1]]));
+  document.getElementById('projList').innerHTML=projs.filter(p=>cat==='all'||p.cat===cat).map(p=>{const t=e?p.en:p.he;const m=p.v.startsWith('loop:')?`<video src="media/${p.v.slice(5)}.mp4" poster="media/${p.v.slice(5)}.jpg" muted loop playsinline controls preload="metadata"></video>`:p.v.startsWith('img:')?`<img class="pi" src="media/${p.v.slice(4)}.jpg" alt="${t[0]}" loading="lazy">`:p.v?`<video src="media/${p.v}.mp4" poster="media/${p.v}.jpg" controls preload="none" playsinline></video>`:`<div class="slot">${slot}<span>${e?'Photo to come':'מקום לתמונה'}</span></div>`;return `<article class="proj">${m}<span class="ptag">${cn[p.cat]}</span><h3>${t[0]}</h3><div class="cl">${t[1]}</div><p>${t[2]}</p></article>`}).join('');
+}
+document.getElementById('chips').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;cat=b.dataset.c;render()});
+const els=[...document.querySelectorAll('[data-en]')];els.forEach(el=>el.dataset.he=el.innerHTML);const alts=[...document.querySelectorAll('[data-alt-en]')];alts.forEach(el=>el.dataset.altHe=el.alt);
+const lb=document.getElementById('lang');
+function heroSrc(l){const v=document.getElementById('hv'),w='media/'+(l==='en'?'hero-en4':'hero')+'.mp4';if(v.getAttribute('src')===w)return;const pz=v.readyState>0&&v.paused;v.setAttribute('src',w);v.load();if(!pz)v.play().catch(()=>{})}
+function setLang(l){L=l;root.lang=l;root.dir=l==='he'?'rtl':'ltr';els.forEach(el=>el.innerHTML=l==='he'?el.dataset.he:el.dataset.en);lb.textContent=l==='he'?'EN':'עברית';lb.lang=l==='he'?'en':'he';lb.setAttribute('aria-label',l==='he'?'Switch to English':'מעבר לעברית');alts.forEach(el=>el.alt=l==='he'?el.dataset.altHe:el.dataset.altEn);render();heroSrc(l);try{setTitle();updPz()}catch(x){}try{localStorage.setItem('lang',l)}catch(x){}}
+try{L=localStorage.getItem('lang')||'he'}catch(x){}
+setLang(L);
+lb.addEventListener('click',()=>setLang(L==='he'?'en':'he'));
+const pages=['home','capabilities','projects','labs','contact','access'],hdr=document.getElementById('hdr'),tabs=document.getElementById('tabs');
+const tt={home:['ראשי','Home'],capabilities:['יכולות','Capabilities'],projects:['פרויקטים','Projects'],labs:['מי אנחנו','About us'],contact:['צור קשר','Contact'],access:['הצהרת נגישות','Accessibility statement']};let cur='home';
+function setTitle(){document.title=tt[cur][L==='he'?0:1]+' | '+(L==='he'?'מחקר דשנים':'Fertilizer Research')}
+function route(ev){let h=location.hash.slice(1);if(!pages.includes(h))h='home';cur=h;pages.forEach(p=>document.getElementById('p-'+p).classList.toggle('on',p===h));[...tabs.querySelectorAll('a')].forEach(a=>{const on=a.getAttribute('href')==='#'+h;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});tabs.classList.remove('open');mb.setAttribute('aria-expanded','false');window.scrollTo(0,0);setTitle();if(ev){const t=document.querySelector('#p-'+h+' h1');if(t)t.focus({preventScroll:true})}}
+const mb=document.getElementById('menu');
+addEventListener('hashchange',route);route();
+document.getElementById('skip').addEventListener('click',ev=>{ev.preventDefault();const t=document.querySelector('.page.on h1')||document.getElementById('main');t.focus()});
+mb.addEventListener('click',()=>{const o=tabs.classList.toggle('open');mb.setAttribute('aria-expanded',String(o))});addEventListener('keydown',ev=>{if(ev.key==='Escape'&&tabs.classList.contains('open')){tabs.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
+addEventListener('scroll',()=>hdr.classList.toggle('solid',scrollY>40),{passive:true});
+document.getElementById('f').addEventListener('submit',ev=>{ev.preventDefault();document.getElementById('ok').hidden=false});
+const hv=document.getElementById('hv'),sb=document.getElementById('snd'),sl=sb.querySelector('span');
+function upd(){sb.classList.toggle('on',!hv.muted);const t=hv.muted?['הפעלת קול','Sound on']:['השתקה','Mute'];sl.dataset.he=t[0];sl.dataset.en=t[1];sl.textContent=L==='he'?t[0]:t[1]}
+sb.addEventListener('click',()=>{if(hv.muted){hv.muted=false;hv.currentTime=0;hv.play().catch(()=>{})}else hv.muted=true;upd()});
+addEventListener('hashchange',()=>{if(location.hash.slice(1)!=='home'&&location.hash){hv.muted=true;upd()}});
+const pz=document.getElementById('pz'),pl=pz.querySelector('span'),pp=document.getElementById('pzp');
+function updPz(){const t=hv.paused?['הפעלת וידאו','Play video']:['עצירת וידאו','Pause video'];pl.dataset.he=t[0];pl.dataset.en=t[1];pl.textContent=L==='he'?t[0]:t[1];pp.setAttribute('d',hv.paused?'M7 4l13 8-13 8z':'M7 5h4v14H7zM13 5h4v14h-4z')}
+pz.addEventListener('click',()=>{if(hv.paused)hv.play().catch(()=>{});else hv.pause()});hv.addEventListener('play',updPz);hv.addEventListener('pause',updPz);updPz();
+}</script>
+
+</body></html>
