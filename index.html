@@ -27,7 +27,7 @@ header.solid{background:rgba(23,77,44,.96)}
 body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--night);z-index:21}
 .nav{max-width:1240px;margin-left:auto;margin-right:auto;margin-inline:auto;display:flex;align-items:center;gap:26px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 15px Rubik,sans-serif;letter-spacing:.04em;white-space:nowrap}
-.brand img{width:46px;height:46px;background:#fff;border-radius:50%;padding:2px}
+.brand img{width:64px;height:64px;background:#fff;border-radius:50%;padding:2px}@media(max-width:600px){.brand img{width:52px;height:52px}}
 .tabs{display:flex;gap:24px;margin-inline-start:auto}
 .tabs a{text-decoration:none;color:#d3e8da;font-size:15px;padding-block:6px;border-bottom:1px solid transparent}
 .tabs a:hover{color:#fff}
@@ -372,7 +372,7 @@ footer .flinks a{color:#fff}
 </main>
 
 <footer class="band" style="padding-block:28px"><div class="wrap">
-  <img src="media/logo-light.png" alt="" style="width:54px;height:54px">
+  <img src="media/logo-color.png" alt="" style="width:96px;height:96px;background:#fff;border-radius:50%;padding:3px">
   <span data-en="Where industrial experience meets applied research.">כשניסיון תעשייתי פוגש מחקר יישומי.</span>
   <span class="flinks"><a href="#access" data-en="Accessibility statement">הצהרת נגישות</a> · © 2026 Fertilizer Research</span>
 </div></footer>
@@ -399,7 +399,7 @@ const team=[
  P('yael',['יעל חורב, <bdi>M.Sc.</bdi>','מנכ״לית','14 שנות ניסיון בתעשייה הכימית, בהן מהנדסת מו״פ בכירה ב-ICL רותם. מומחית בתכנון תהליכים, הגדלת סקאלה וניהול פרויקטים.'],['Yael Horev, M.Sc.','CEO','14 years in the chemical industry, including senior R&amp;D engineer at ICL Rotem. Expert in process design, scale-up and project management.']),
  P('elroei',['ד״ר אלרואי דוד','סמנכ״ל טכנולוגיות (CTO)','18 שנות ניסיון, לשעבר מנהל מחלקת טכנולוגיה ופיתוח ב-ICL רותם. מומחה לחומצה זרחתית וגופריתית ולדשנים מסיסים ומיוחדים.'],['Elroei David, Ph.D.','CTO','18 years of experience, formerly head of Technology &amp; Development at ICL Rotem. Expert in phosphoric and sulfuric acid and in soluble and specialty fertilizers.']),
  P('oriya',['ד״ר אוריה בלוס מרואני','ראש מעבדה וחוקרת','דוקטורט בכימיה והנדסה ביו-רפואית ותואר ראשון בהנדסה כימית. ניסיון בכימיה אנליטית, אלקטרוכימיה וסינתזה.'],['Oriya Belous Maruani, Ph.D.','Lab Head and Researcher','Ph.D. in Chemistry and Biomedical Engineering, B.Sc. in Chemical Engineering. Experienced in analytical chemistry, electrochemistry and synthesis.']),
- P('karin',['קרין זרניצקי, <bdi>M.Sc.</bdi>','כימאית מעבדה','מחקר מעבדה ותכנון ניסויים. רקע בביוכימיה, ביולוגיה מולקולרית, מיקרוסקופיה מתקדמת וניתוח נתונים.'],['Karin Zarnitzki, M.Sc.','Lab Chemist','Laboratory research and experimental design. Background in biochemistry, molecular biology, advanced microscopy and data analysis.'])];
+ P('karin',['קארין זרניצקי, <bdi>M.Sc.</bdi>','כימאית מעבדה','מחקר מעבדה ותכנון ניסויים. רקע בביוכימיה, ביולוגיה מולקולרית, מיקרוסקופיה מתקדמת וניתוח נתונים.'],['Karin Zarnitzki, M.Sc.','Lab Chemist','Laboratory research and experimental design. Background in biochemistry, molecular biology, advanced microscopy and data analysis.'])];
 const advisors=[
  P('uri',['ד״ר אורי ששון-כהן','יועץ חומצה זרחתית','למעלה מ-40 שנות ניסיון, לשעבר מהנדס תהליכים ראשי ב-ICL רותם. מומחה בעל שם עולמי לתהליכי חומצה זרחתית וגופריתית.'],['Uri Sasson-Cohen, Ph.D.','Phosphoric acid advisor','Over 40 years of experience, formerly Chief Process Engineer at ICL Rotem. A world-renowned expert in phosphoric and sulfuric acid processes.']),
  P('josef',['ד״ר יוסף לטי','יועץ אשלג','למעלה מ-40 שנות ניסיון, לשעבר הכימאי הראשי ב-ICL ים המלח. מומחה עולמי לאשלג ולהעשרת עפרות, יועץ לחברות כרייה מובילות.'],['Josef Lati, Ph.D.','Potash advisor','Over 40 years of experience, formerly Chief Chemist at ICL Dead Sea. A world-class potash and ore beneficiation expert, advising leading mining companies.']),
