@@ -128,10 +128,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 .intro .kick{color:var(--leaf)}
 .intro p{max-width:40em;color:var(--mute);font-size:clamp(17px,1.5vw,19px)}
 .intro .links a+a{color:var(--deep)}
-.eqg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
-.eqg img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:6px}
-.eqg{grid-template-columns:repeat(5,minmax(0,1fr))}.eqg img.wide{grid-column:span 2;aspect-ratio:auto;height:100%}
-@media(max-width:600px){.eqg{grid-template-columns:repeat(3,minmax(0,1fr))}.eqg img.wide{grid-column:span 3;order:-1;height:auto;aspect-ratio:16/9}}
+.eqg{display:flex;flex-wrap:wrap;gap:12px;margin-top:44px;align-items:flex-start}
+.eqg img{display:block;height:auto;min-width:0;flex-basis:0;border-radius:6px}
+@media(max-width:700px){.eqg img{flex-basis:100%}}
+@media(max-width:600px){}
 .people{max-width:1080px;margin-left:auto;margin-right:auto;margin-inline:auto}
 .steps.eq5{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:980px){.steps.eq5{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -156,7 +156,7 @@ footer .flinks a{color:#fff}
 .ptype li{margin-bottom:7px;padding-inline-start:4px}
 .ptype li::marker{color:var(--leaf);font-weight:600}
 @media(max-width:900px){.ptypes{grid-template-columns:minmax(0,1fr)}}
-@supports not (aspect-ratio:1/1){.ph.vid{height:56.25vw;max-height:92vh}.eqg img,.gal img,.proj img,.proj video,.proj .slot{height:auto}}
+@supports not (aspect-ratio:1/1){.ph.vid{height:56.25vw;max-height:92vh}.gal img,.proj img,.proj video,.proj .slot{height:auto}}
 </style>
 
 
@@ -203,22 +203,6 @@ footer .flinks a{color:#fff}
     <div class="people" id="team"><div class="person "><div class="ph0"><img src="media/yael.jpg" alt="יעל חורב, M.Sc."></div><h3>יעל חורב, <bdi>M.Sc.</bdi></h3><div class="role">מנכ״לית</div><p>14 שנות ניסיון בתעשייה הכימית, בהן מהנדסת מו״פ בכירה ב-ICL רותם. מומחית בתכנון תהליכים, הגדלת סקאלה וניהול פרויקטים.</p></div><div class="person "><div class="ph0"><img src="media/elroei.jpg" alt="ד״ר אלרואי דוד"></div><h3>ד״ר אלרואי דוד</h3><div class="role">סמנכ״ל טכנולוגיות (CTO)</div><p>18 שנות ניסיון, לשעבר מנהל מחלקת טכנולוגיה ופיתוח ב-ICL רותם. מומחה לחומצה זרחתית וגופריתית ולדשנים מסיסים ומיוחדים.</p></div><div class="person "><div class="ph0"><img src="media/oriya.jpg" alt="ד״ר אוריה בלוס מרואני"></div><h3>ד״ר אוריה בלוס מרואני</h3><div class="role">ראש מעבדה וחוקרת</div><p>דוקטורט בכימיה והנדסה ביו-רפואית ותואר ראשון בהנדסה כימית. ניסיון בכימיה אנליטית, אלקטרוכימיה וסינתזה.</p></div><div class="person "><div class="ph0"><img src="media/karin.jpg" alt="קארין זרניצקי, M.Sc."></div><h3>קארין זרניצקי, <bdi>M.Sc.</bdi></h3><div class="role">כימאית מעבדה</div><p>מחקר מעבדה ותכנון ניסויים. רקע בביוכימיה, ביולוגיה מולקולרית, מיקרוסקופיה מתקדמת וניתוח נתונים.</p></div></div>
     <h2 class="ctr" style="margin-top:64px" data-en="In-house specialists" data-he="מומחים בכירים">מומחים בכירים</h2>
     <div class="people" id="advisors"><div class="person "><div class="ph0"><img src="media/uri.jpg" alt="ד״ר אורי ששון-כהן"></div><h3>ד״ר אורי ששון-כהן</h3><div class="role">יועץ חומצה זרחתית</div><p>למעלה מ-40 שנות ניסיון, לשעבר מהנדס תהליכים ראשי ב-ICL רותם. מומחה בעל שם עולמי לתהליכי חומצה זרחתית וגופריתית.</p></div><div class="person "><div class="ph0"><img src="media/josef.jpg" alt="ד״ר יוסף לטי"></div><h3>ד״ר יוסף לטי</h3><div class="role">יועץ אשלג</div><p>למעלה מ-40 שנות ניסיון, לשעבר הכימאי הראשי ב-ICL ים המלח. מומחה עולמי לאשלג ולהעשרת עפרות, יועץ לחברות כרייה מובילות.</p></div><div class="person "><div class="ph0"><img src="media/david.jpg" alt="דוד שטרית, M.Sc."></div><h3>דוד שטרית, <bdi>M.Sc.</bdi></h3><div class="role">יועץ כרייה והעשרה</div><p>למעלה מ-40 שנות ניסיון, לשעבר מנהל הכרייה וההעשרה ב-ICL רותם. מומחה בגאולוגיה ובהתאמת פוספטים לייצור חומצה זרחתית.</p></div><div class="person "><div class="ph0"><img src="media/reuven.jpg" alt="ראובן שלזינגר, B.Sc."></div><h3>ראובן שלזינגר, <bdi>B.Sc.</bdi></h3><div class="role">יועץ העשרת פוספטים</div><p>למעלה מ-40 שנות ניסיון בהעשרת פוספטים, לשעבר חוקר ומהנדס העשרה ב-ICL רותם. מתמחה בהתאמת תהליכי העשרה לייצור חומצה זרחתית.</p></div></div>
-  </div>
-  <div class="wrap" style="margin-top:72px">
-    <h2 class="ctr" data-en="Lab equipment" data-he="הציוד במעבדה">הציוד במעבדה</h2>
-    <div class="steps eq5">
-      <div><b data-en="Batch experiments" data-he="ניסויים מנתיים">ניסויים מנתיים</b><span data-en="Jacketed reactors with heating and stirring, for testing chemistry and process conditions." data-he="ריאקטורים עם מעטפת חימום וערבול, לבחינת הכימיה ותנאי התהליך.">ריאקטורים עם מעטפת חימום וערבול, לבחינת הכימיה ותנאי התהליך.</span></div>
-      <div><b data-en="Semi-batch experiments" data-he="ניסויים חצי מנתיים">ניסויים חצי מנתיים</b><span data-en="Controlled feeding of materials during the run, with precise dosing pumps." data-he="הזנה מבוקרת של חומרים במהלך הניסוי, באמצעות משאבות מינון מדויקות.">הזנה מבוקרת של חומרים במהלך הניסוי, באמצעות משאבות מינון מדויקות.</span></div>
-      <div><b data-en="Process and separation systems" data-he="מערכות תהליך והפרדה">מערכות תהליך והפרדה</b><span data-en="Continuous reactors, columns and ion exchangers, several types of filtration equipment, vacuum pumps, stirrers, a crystallization system and more." data-he="ריאקטורים רציפים, קולונות ומחליפי יונים, ציוד סינון מכמה סוגים, משאבות ואקום, בוחשים, מערכת גיבוש ועוד.">ריאקטורים רציפים, קולונות ומחליפי יונים, ציוד סינון מכמה סוגים, משאבות ואקום, בוחשים, מערכת גיבוש ועוד.</span></div>
-      <div><b data-en="Analytical equipment" data-he="ציוד אנליטי">ציוד אנליטי</b><span data-en="Titrators, a spectrophotometer and ion analyzers, for analyzing raw materials, products and experiment results." data-he="מכשירי טיטרציה, ספקטרופוטומטר ויון אנלייזרים, לאנליזה של חומרי גלם, מוצרים ותוצאות ניסויים.">מכשירי טיטרציה, ספקטרופוטומטר ויון אנלייזרים, לאנליזה של חומרי גלם, מוצרים ותוצאות ניסויים.</span></div>
-      <div><b data-en="Custom equipment" data-he="ציוד מותאם אישית">ציוד מותאם אישית</b><span data-en="Set-ups we design and build around each project's needs." data-he="מערכות שאנחנו מתכננים ובונים בהתאם לצרכי הפרויקט.">מערכות שאנחנו מתכננים ובונים בהתאם לצרכי הפרויקט.</span></div>
-    </div>
-    <div class="eqg">
-      <img src="media/eq1.jpg" alt="מאייד סיבובי" data-alt-en="Rotary evaporator" data-alt-he="מאייד סיבובי">
-      <img src="media/eq2.jpg" alt="צנטריפוגה מעבדתית" data-alt-en="Laboratory centrifuge" data-alt-he="צנטריפוגה מעבדתית">
-      <img src="media/eq3.jpg" alt="מערך ריאקטור עם בוחש עילי" data-alt-en="Reactor set-up with overhead stirrer" data-alt-he="מערך ריאקטור עם בוחש עילי">
-      <img class="wide" src="media/titration.jpg" alt="עמדת טיטרציה ומדידת pH במעבדה" data-alt-en="Titration and pH measurement bench in the lab" data-alt-he="עמדת טיטרציה ומדידת pH במעבדה">
-    </div>
   </div>
   <div class="wrap" style="margin-top:72px"><h2 class="ctr" data-en="In the lab and in the field" data-he="במעבדה ובשטח">במעבדה ובשטח</h2></div>
   <div class="wrap gal" style="margin-top:12px">
@@ -290,7 +274,7 @@ const projs=[
  R('fert','img:p2',['מיני-פיילוט רציף לחומצה זרחתית','ישראל–רוסיה','הפעלת מיני-פיילוט רציף לייצור חומצה זרחתית מ-DCP, בתנאי המיהידרט ודיהידרט.'],['Continuous phosphoric acid mini-pilot','Israel–Russia','Running a continuous mini-pilot that produces phosphoric acid from DCP under hemihydrate and dihydrate conditions.']),
  R('fert','img:lle',['ייצור חומצה זרחתית לבנה ב-LLE','רוסיה','פיתוח תהליך לייצור חומצה לבנה במיצוי נוזל-נוזל (LLE), כולל בחירת ממסים, התאמת שלבי הטיפול המקדים ותכנון פיילוט.'],['White phosphoric acid by LLE','Russia','Developing a liquid–liquid extraction (LLE) process for white acid, including solvent selection, adapting the pre-treatment steps and pilot design.']),
  R('fert','img:p4',['בחינת סלע פוספט חדש לייצור חומצה','פרו–ישראל','בחינת התאמתו של סלע פוספט חדש לייצור חומצה זרחתית, באמצעות בדיקות ריאקטיביות, ניבוי אתגרים תפעוליים וקביעת פרמטרים תהליכיים.'],['Testing a new phosphate rock for acid production','Peru–Israel','Assessing a new phosphate rock for phosphoric acid production through reactivity tests, forecasting operational challenges and setting process parameters.']),
- R('fert','loop:map',['MAP מסיס מחומצה ירוקה','רוסיה','פיתוח תהליך ייחודי לייצור MAP מסיס במים (MAPws) מחומצה ירוקה.'],['Water-soluble MAP from green acid','Russia','A unique process for producing water-soluble MAP (MAPws) from green acid.']),
+ R('fert','loop:map',['MAP מסיס מחומצה באיכות טכנית','רוסיה','פיתוח תהליך ייחודי לייצור MAP מסיס במים (MAPws) מחומצה באיכות טכנית, בניצולת של מעל 85%.'],['Water-soluble MAP from merchant grade acid','Russia','A unique process for producing water-soluble MAP (MAPws) from merchant grade acid (MGA), with a yield above 85%.']),
  R('fert','img:p6',['תהליך חדשני לייצור MKP','רוסיה–ישראל','פיתוח תהליך חדשני לייצור MKP מ-DCP ומ-SOP.'],['A novel MKP process','Russia–Israel','A novel process for producing MKP from DCP and SOP.']),
  R('fert','img:p7',['מפעל דואלי ל-MAP ו-MKP','פיתוח פנימי','פיתוח תהליך ייחודי למפעל אחד שמייצר MAP או MKP בהתאם לדרישה.'],['Dual MAP and MKP plant','In-house development','A unique process for a single plant that produces MAP or MKP on demand.']),
  R('fert','img:ppa',['חומצה מטוהרת ללא ממסים','פיתוח פנימי','פיתוח דרך ייחודית לייצור חומצה מטוהרת ללא שימוש בממסים.'],['Solvent-free purified acid','In-house development','A unique route to purified acid without the use of solvents.']),

@@ -128,10 +128,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 .intro .kick{color:var(--leaf)}
 .intro p{max-width:40em;color:var(--mute);font-size:clamp(17px,1.5vw,19px)}
 .intro .links a+a{color:var(--deep)}
-.eqg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
-.eqg img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:6px}
-.eqg{grid-template-columns:repeat(5,minmax(0,1fr))}.eqg img.wide{grid-column:span 2;aspect-ratio:auto;height:100%}
-@media(max-width:600px){.eqg{grid-template-columns:repeat(3,minmax(0,1fr))}.eqg img.wide{grid-column:span 3;order:-1;height:auto;aspect-ratio:16/9}}
+.eqg{display:flex;flex-wrap:wrap;gap:12px;margin-top:44px;align-items:flex-start}
+.eqg img{display:block;height:auto;min-width:0;flex-basis:0;border-radius:6px}
+@media(max-width:700px){.eqg img{flex-basis:100%}}
+@media(max-width:600px){}
 .people{max-width:1080px;margin-left:auto;margin-right:auto;margin-inline:auto}
 .steps.eq5{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:980px){.steps.eq5{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -156,7 +156,7 @@ footer .flinks a{color:#fff}
 .ptype li{margin-bottom:7px;padding-inline-start:4px}
 .ptype li::marker{color:var(--leaf);font-weight:600}
 @media(max-width:900px){.ptypes{grid-template-columns:minmax(0,1fr)}}
-@supports not (aspect-ratio:1/1){.ph.vid{height:56.25vw;max-height:92vh}.eqg img,.gal img,.proj img,.proj video,.proj .slot{height:auto}}
+@supports not (aspect-ratio:1/1){.ph.vid{height:56.25vw;max-height:92vh}.gal img,.proj img,.proj video,.proj .slot{height:auto}}
 </style>
 
 
@@ -193,7 +193,7 @@ footer .flinks a{color:#fff}
       <article class="ptype">
         <div class="pti" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 10h12M17 10v14L8 44a4 4 0 0 0 3.6 6h17"></path><path d="M23 10v14l4 8"></path><path d="M11 38h12"></path><path d="M32 54V34l8 5v-5l8 5v-5l8 5v15z"></path><path d="M50 26v8"></path><path d="M36 48h3M44 48h3M52 48h1"></path></svg></div>
         <span class="ptn">01</span>
-        <h3 data-en="Development project for a client" data-he="פרויקט פיתוח עבור לקוח">Development project for a client</h3>
+        <h3 data-en="Client development project" data-he="פרויקט פיתוח עבור לקוח">Client development project</h3>
         <p data-en="Developing or improving a process to meet a client's need, from our lab to implementation at their plant." data-he="פיתוח או שיפור תהליך לפי הצורך של הלקוח, מהמעבדה שלנו ועד היישום במפעל שלו.">Developing or improving a process to meet a client's need, from our lab to implementation at their plant.</p>
         <ol>
           <li data-en="Initial call: the challenge, goals and constraints" data-he="שיחה ראשונית: האתגר, היעדים והאילוצים">Initial call: the challenge, goals and constraints</li>
@@ -226,6 +226,22 @@ footer .flinks a{color:#fff}
           <li data-en="Readiness for industrial production" data-he="מוכנות לייצור תעשייתי">Readiness for industrial production</li>
         </ol>
       </article>
+    </div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2 class="ctr" data-en="Lab equipment" data-he="הציוד במעבדה">Lab equipment</h2>
+    <div class="steps eq5">
+      <div><b data-en="Batch experiments" data-he="ניסויים מנתיים">Batch experiments</b><span data-en="Jacketed reactors with heating and stirring, for testing chemistry and process conditions." data-he="ריאקטורים עם מעטפת חימום וערבול, לבחינת הכימיה ותנאי התהליך.">Jacketed reactors with heating and stirring, for testing chemistry and process conditions.</span></div>
+      <div><b data-en="Semi-batch experiments" data-he="ניסויים חצי מנתיים">Semi-batch experiments</b><span data-en="Controlled feeding of materials during the run, with precise dosing pumps." data-he="הזנה מבוקרת של חומרים במהלך הניסוי, באמצעות משאבות מינון מדויקות.">Controlled feeding of materials during the run, with precise dosing pumps.</span></div>
+      <div><b data-en="Process and separation systems" data-he="מערכות תהליך והפרדה">Process and separation systems</b><span data-en="Continuous reactors, columns and ion exchangers, several types of filtration equipment, vacuum pumps, stirrers, a crystallization system and more." data-he="ריאקטורים רציפים, קולונות ומחליפי יונים, ציוד סינון מכמה סוגים, משאבות ואקום, בוחשים, מערכת גיבוש ועוד.">Continuous reactors, columns and ion exchangers, several types of filtration equipment, vacuum pumps, stirrers, a crystallization system and more.</span></div>
+      <div><b data-en="Analytical equipment" data-he="ציוד אנליטי">Analytical equipment</b><span data-en="Titrators, a spectrophotometer and ion analyzers, for analyzing raw materials, products and experiment results." data-he="מכשירי טיטרציה, ספקטרופוטומטר ויון אנלייזרים, לאנליזה של חומרי גלם, מוצרים ותוצאות ניסויים.">Titrators, a spectrophotometer and ion analyzers, for analyzing raw materials, products and experiment results.</span></div>
+      <div><b data-en="Custom equipment" data-he="ציוד מותאם אישית">Custom equipment</b><span data-en="Set-ups we design and build around each project's needs." data-he="מערכות שאנחנו מתכננים ובונים בהתאם לצרכי הפרויקט.">Set-ups we design and build around each project's needs.</span></div>
+    </div>
+    <div class="eqg">
+      <img src="media/reactors.jpg" style="flex-grow:1.333" alt="Jacketed reactor system with overhead stirrers and dosing pumps" data-alt-en="Jacketed reactor system with overhead stirrers and dosing pumps" data-alt-he="מערכת ריאקטורים עם מעטפת, בוחשים עיליים ומשאבות מינון">
+      <img src="media/ix-columns.jpg" style="flex-grow:.75" alt="Ion exchange resin columns with peristaltic pumps" data-alt-en="Ion exchange resin columns with peristaltic pumps" data-alt-he="קולונות שרף לחילוף יונים עם משאבות פריסטלטיות">
+      <img src="media/eq3.jpg" style="flex-grow:.75" alt="Reactor set-up with overhead stirrer" data-alt-en="Reactor set-up with overhead stirrer" data-alt-he="מערך ריאקטור עם בוחש עילי">
+      <img src="media/titration.jpg" style="flex-grow:1.778" alt="Titration and pH measurement bench in the lab" data-alt-en="Titration and pH measurement bench in the lab" data-alt-he="עמדת טיטרציה ומדידת pH במעבדה">
     </div>
   </div></div>
 </section>
@@ -293,7 +309,7 @@ const projs=[
  R('fert','img:p2',['מיני-פיילוט רציף לחומצה זרחתית','ישראל–רוסיה','הפעלת מיני-פיילוט רציף לייצור חומצה זרחתית מ-DCP, בתנאי המיהידרט ודיהידרט.'],['Continuous phosphoric acid mini-pilot','Israel–Russia','Running a continuous mini-pilot that produces phosphoric acid from DCP under hemihydrate and dihydrate conditions.']),
  R('fert','img:lle',['ייצור חומצה זרחתית לבנה ב-LLE','רוסיה','פיתוח תהליך לייצור חומצה לבנה במיצוי נוזל-נוזל (LLE), כולל בחירת ממסים, התאמת שלבי הטיפול המקדים ותכנון פיילוט.'],['White phosphoric acid by LLE','Russia','Developing a liquid–liquid extraction (LLE) process for white acid, including solvent selection, adapting the pre-treatment steps and pilot design.']),
  R('fert','img:p4',['בחינת סלע פוספט חדש לייצור חומצה','פרו–ישראל','בחינת התאמתו של סלע פוספט חדש לייצור חומצה זרחתית, באמצעות בדיקות ריאקטיביות, ניבוי אתגרים תפעוליים וקביעת פרמטרים תהליכיים.'],['Testing a new phosphate rock for acid production','Peru–Israel','Assessing a new phosphate rock for phosphoric acid production through reactivity tests, forecasting operational challenges and setting process parameters.']),
- R('fert','loop:map',['MAP מסיס מחומצה ירוקה','רוסיה','פיתוח תהליך ייחודי לייצור MAP מסיס במים (MAPws) מחומצה ירוקה.'],['Water-soluble MAP from green acid','Russia','A unique process for producing water-soluble MAP (MAPws) from green acid.']),
+ R('fert','loop:map',['MAP מסיס מחומצה באיכות טכנית','רוסיה','פיתוח תהליך ייחודי לייצור MAP מסיס במים (MAPws) מחומצה באיכות טכנית, בניצולת של מעל 85%.'],['Water-soluble MAP from merchant grade acid','Russia','A unique process for producing water-soluble MAP (MAPws) from merchant grade acid (MGA), with a yield above 85%.']),
  R('fert','img:p6',['תהליך חדשני לייצור MKP','רוסיה–ישראל','פיתוח תהליך חדשני לייצור MKP מ-DCP ומ-SOP.'],['A novel MKP process','Russia–Israel','A novel process for producing MKP from DCP and SOP.']),
  R('fert','img:p7',['מפעל דואלי ל-MAP ו-MKP','פיתוח פנימי','פיתוח תהליך ייחודי למפעל אחד שמייצר MAP או MKP בהתאם לדרישה.'],['Dual MAP and MKP plant','In-house development','A unique process for a single plant that produces MAP or MKP on demand.']),
  R('fert','img:ppa',['חומצה מטוהרת ללא ממסים','פיתוח פנימי','פיתוח דרך ייחודית לייצור חומצה מטוהרת ללא שימוש בממסים.'],['Solvent-free purified acid','In-house development','A unique route to purified acid without the use of solvents.']),

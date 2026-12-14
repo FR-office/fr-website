@@ -128,10 +128,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 .intro .kick{color:var(--leaf)}
 .intro p{max-width:40em;color:var(--mute);font-size:clamp(17px,1.5vw,19px)}
 .intro .links a+a{color:var(--deep)}
-.eqg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
-.eqg img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:6px}
-.eqg{grid-template-columns:repeat(5,minmax(0,1fr))}.eqg img.wide{grid-column:span 2;aspect-ratio:auto;height:100%}
-@media(max-width:600px){.eqg{grid-template-columns:repeat(3,minmax(0,1fr))}.eqg img.wide{grid-column:span 3;order:-1;height:auto;aspect-ratio:16/9}}
+.eqg{display:flex;flex-wrap:wrap;gap:12px;margin-top:44px;align-items:flex-start}
+.eqg img{display:block;height:auto;min-width:0;flex-basis:0;border-radius:6px}
+@media(max-width:700px){.eqg img{flex-basis:100%}}
+@media(max-width:600px){}
 .people{max-width:1080px;margin-left:auto;margin-right:auto;margin-inline:auto}
 .steps.eq5{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:980px){.steps.eq5{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -156,7 +156,7 @@ footer .flinks a{color:#fff}
 .ptype li{margin-bottom:7px;padding-inline-start:4px}
 .ptype li::marker{color:var(--leaf);font-weight:600}
 @media(max-width:900px){.ptypes{grid-template-columns:minmax(0,1fr)}}
-@supports not (aspect-ratio:1/1){.ph.vid{height:56.25vw;max-height:92vh}.eqg img,.gal img,.proj img,.proj video,.proj .slot{height:auto}}
+@supports not (aspect-ratio:1/1){.ph.vid{height:56.25vw;max-height:92vh}.gal img,.proj img,.proj video,.proj .slot{height:auto}}
 </style>
 
 
@@ -203,22 +203,6 @@ footer .flinks a{color:#fff}
     <div class="people" id="team"><div class="person "><div class="ph0"><img src="media/yael.jpg" alt="Yael Horev, M.Sc."></div><h3>Yael Horev, M.Sc.</h3><div class="role">CEO</div><p>14 years in the chemical industry, including senior R&amp;D engineer at ICL Rotem. Expert in process design, scale-up and project management.</p></div><div class="person "><div class="ph0"><img src="media/elroei.jpg" alt="Elroei David, Ph.D."></div><h3>Elroei David, Ph.D.</h3><div class="role">CTO</div><p>18 years of experience, formerly head of Technology &amp; Development at ICL Rotem. Expert in phosphoric and sulfuric acid and in soluble and specialty fertilizers.</p></div><div class="person "><div class="ph0"><img src="media/oriya.jpg" alt="Oriya Belous Maruani, Ph.D."></div><h3>Oriya Belous Maruani, Ph.D.</h3><div class="role">Lab Head and Researcher</div><p>Ph.D. in Chemistry and Biomedical Engineering, B.Sc. in Chemical Engineering. Experienced in analytical chemistry, electrochemistry and synthesis.</p></div><div class="person "><div class="ph0"><img src="media/karin.jpg" alt="Karin Zarnitzki, M.Sc."></div><h3>Karin Zarnitzki, M.Sc.</h3><div class="role">Lab Chemist</div><p>Laboratory research and experimental design. Background in biochemistry, molecular biology, advanced microscopy and data analysis.</p></div></div>
     <h2 class="ctr" style="margin-top:64px" data-en="In-house specialists" data-he="מומחים בכירים">In-house specialists</h2>
     <div class="people" id="advisors"><div class="person "><div class="ph0"><img src="media/uri.jpg" alt="Uri Sasson-Cohen, Ph.D."></div><h3>Uri Sasson-Cohen, Ph.D.</h3><div class="role">Phosphoric acid advisor</div><p>Over 40 years of experience, formerly Chief Process Engineer at ICL Rotem. A world-renowned expert in phosphoric and sulfuric acid processes.</p></div><div class="person "><div class="ph0"><img src="media/josef.jpg" alt="Josef Lati, Ph.D."></div><h3>Josef Lati, Ph.D.</h3><div class="role">Potash advisor</div><p>Over 40 years of experience, formerly Chief Chemist at ICL Dead Sea. A world-class potash and ore beneficiation expert, advising leading mining companies.</p></div><div class="person "><div class="ph0"><img src="media/david.jpg" alt="David Shitrit, M.Sc."></div><h3>David Shitrit, M.Sc.</h3><div class="role">Mining and beneficiation advisor</div><p>Over 40 years of experience, formerly Mining and Beneficiation Manager at ICL Rotem. Expert in geology and in adapting phosphates for phosphoric acid.</p></div><div class="person "><div class="ph0"><img src="media/reuven.jpg" alt="Reuven Shlezinger, B.Sc."></div><h3>Reuven Shlezinger, B.Sc.</h3><div class="role">Phosphate beneficiation advisor</div><p>Over 40 years in phosphate beneficiation, formerly beneficiation researcher and engineer at ICL Rotem. Specializes in adapting beneficiation for phosphoric acid.</p></div></div>
-  </div>
-  <div class="wrap" style="margin-top:72px">
-    <h2 class="ctr" data-en="Lab equipment" data-he="הציוד במעבדה">Lab equipment</h2>
-    <div class="steps eq5">
-      <div><b data-en="Batch experiments" data-he="ניסויים מנתיים">Batch experiments</b><span data-en="Jacketed reactors with heating and stirring, for testing chemistry and process conditions." data-he="ריאקטורים עם מעטפת חימום וערבול, לבחינת הכימיה ותנאי התהליך.">Jacketed reactors with heating and stirring, for testing chemistry and process conditions.</span></div>
-      <div><b data-en="Semi-batch experiments" data-he="ניסויים חצי מנתיים">Semi-batch experiments</b><span data-en="Controlled feeding of materials during the run, with precise dosing pumps." data-he="הזנה מבוקרת של חומרים במהלך הניסוי, באמצעות משאבות מינון מדויקות.">Controlled feeding of materials during the run, with precise dosing pumps.</span></div>
-      <div><b data-en="Process and separation systems" data-he="מערכות תהליך והפרדה">Process and separation systems</b><span data-en="Continuous reactors, columns and ion exchangers, several types of filtration equipment, vacuum pumps, stirrers, a crystallization system and more." data-he="ריאקטורים רציפים, קולונות ומחליפי יונים, ציוד סינון מכמה סוגים, משאבות ואקום, בוחשים, מערכת גיבוש ועוד.">Continuous reactors, columns and ion exchangers, several types of filtration equipment, vacuum pumps, stirrers, a crystallization system and more.</span></div>
-      <div><b data-en="Analytical equipment" data-he="ציוד אנליטי">Analytical equipment</b><span data-en="Titrators, a spectrophotometer and ion analyzers, for analyzing raw materials, products and experiment results." data-he="מכשירי טיטרציה, ספקטרופוטומטר ויון אנלייזרים, לאנליזה של חומרי גלם, מוצרים ותוצאות ניסויים.">Titrators, a spectrophotometer and ion analyzers, for analyzing raw materials, products and experiment results.</span></div>
-      <div><b data-en="Custom equipment" data-he="ציוד מותאם אישית">Custom equipment</b><span data-en="Set-ups we design and build around each project's needs." data-he="מערכות שאנחנו מתכננים ובונים בהתאם לצרכי הפרויקט.">Set-ups we design and build around each project's needs.</span></div>
-    </div>
-    <div class="eqg">
-      <img src="media/eq1.jpg" alt="Rotary evaporator" data-alt-en="Rotary evaporator" data-alt-he="מאייד סיבובי">
-      <img src="media/eq2.jpg" alt="Laboratory centrifuge" data-alt-en="Laboratory centrifuge" data-alt-he="צנטריפוגה מעבדתית">
-      <img src="media/eq3.jpg" alt="Reactor set-up with overhead stirrer" data-alt-en="Reactor set-up with overhead stirrer" data-alt-he="מערך ריאקטור עם בוחש עילי">
-      <img class="wide" src="media/titration.jpg" alt="Titration and pH measurement bench in the lab" data-alt-en="Titration and pH measurement bench in the lab" data-alt-he="עמדת טיטרציה ומדידת pH במעבדה">
-    </div>
   </div>
   <div class="wrap" style="margin-top:72px"><h2 class="ctr" data-en="In the lab and in the field" data-he="במעבדה ובשטח">In the lab and in the field</h2></div>
   <div class="wrap gal" style="margin-top:12px">
@@ -290,7 +274,7 @@ const projs=[
  R('fert','img:p2',['מיני-פיילוט רציף לחומצה זרחתית','ישראל–רוסיה','הפעלת מיני-פיילוט רציף לייצור חומצה זרחתית מ-DCP, בתנאי המיהידרט ודיהידרט.'],['Continuous phosphoric acid mini-pilot','Israel–Russia','Running a continuous mini-pilot that produces phosphoric acid from DCP under hemihydrate and dihydrate conditions.']),
  R('fert','img:lle',['ייצור חומצה זרחתית לבנה ב-LLE','רוסיה','פיתוח תהליך לייצור חומצה לבנה במיצוי נוזל-נוזל (LLE), כולל בחירת ממסים, התאמת שלבי הטיפול המקדים ותכנון פיילוט.'],['White phosphoric acid by LLE','Russia','Developing a liquid–liquid extraction (LLE) process for white acid, including solvent selection, adapting the pre-treatment steps and pilot design.']),
  R('fert','img:p4',['בחינת סלע פוספט חדש לייצור חומצה','פרו–ישראל','בחינת התאמתו של סלע פוספט חדש לייצור חומצה זרחתית, באמצעות בדיקות ריאקטיביות, ניבוי אתגרים תפעוליים וקביעת פרמטרים תהליכיים.'],['Testing a new phosphate rock for acid production','Peru–Israel','Assessing a new phosphate rock for phosphoric acid production through reactivity tests, forecasting operational challenges and setting process parameters.']),
- R('fert','loop:map',['MAP מסיס מחומצה ירוקה','רוסיה','פיתוח תהליך ייחודי לייצור MAP מסיס במים (MAPws) מחומצה ירוקה.'],['Water-soluble MAP from green acid','Russia','A unique process for producing water-soluble MAP (MAPws) from green acid.']),
+ R('fert','loop:map',['MAP מסיס מחומצה באיכות טכנית','רוסיה','פיתוח תהליך ייחודי לייצור MAP מסיס במים (MAPws) מחומצה באיכות טכנית, בניצולת של מעל 85%.'],['Water-soluble MAP from merchant grade acid','Russia','A unique process for producing water-soluble MAP (MAPws) from merchant grade acid (MGA), with a yield above 85%.']),
  R('fert','img:p6',['תהליך חדשני לייצור MKP','רוסיה–ישראל','פיתוח תהליך חדשני לייצור MKP מ-DCP ומ-SOP.'],['A novel MKP process','Russia–Israel','A novel process for producing MKP from DCP and SOP.']),
  R('fert','img:p7',['מפעל דואלי ל-MAP ו-MKP','פיתוח פנימי','פיתוח תהליך ייחודי למפעל אחד שמייצר MAP או MKP בהתאם לדרישה.'],['Dual MAP and MKP plant','In-house development','A unique process for a single plant that produces MAP or MKP on demand.']),
  R('fert','img:ppa',['חומצה מטוהרת ללא ממסים','פיתוח פנימי','פיתוח דרך ייחודית לייצור חומצה מטוהרת ללא שימוש בממסים.'],['Solvent-free purified acid','In-house development','A unique route to purified acid without the use of solvents.']),
