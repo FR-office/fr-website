@@ -301,7 +301,7 @@ function render(){
 $('chips').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;cat=b.dataset.c;render()});
 const els=[...document.querySelectorAll('[data-en]')];els.forEach(el=>{if(el.dataset.he===undefined)el.dataset.he=el.innerHTML});const alts=[...document.querySelectorAll('[data-alt-en]')];alts.forEach(el=>{if(el.dataset.altHe===undefined)el.dataset.altHe=el.alt});
 const lb=$('lang');
-function heroSrc(l){const v=$('hv');if(!v.load)return;const w='media/'+(l==='en'?'hero-en4':'hero')+'.mp4';if(v.getAttribute('src')===w)return;const pz=v.readyState>0&&v.paused;v.setAttribute('src',w);v.load();if(!pz)v.play().catch(()=>{})}
+function heroSrc(l){const v=$('hv');if(!v.load)return;const w='media/'+(l==='en'?'hero-en5':'hero2')+'.mp4';if(v.getAttribute('src')===w)return;const pz=v.readyState>0&&v.paused;v.setAttribute('src',w);v.load();if(!pz)v.play().catch(()=>{})}
 function setLang(l){L=l;root.lang=l;root.dir=l==='he'?'rtl':'ltr';els.forEach(el=>el.innerHTML=l==='he'?el.dataset.he:el.dataset.en);lb.textContent=l==='he'?'EN':'עברית';lb.lang=l==='he'?'en':'he';lb.setAttribute('aria-label',l==='he'?'Switch to English':'מעבר לעברית');alts.forEach(el=>el.alt=l==='he'?el.dataset.altHe:el.dataset.altEn);render();heroSrc(l);try{setTitle();updPz()}catch(x){}try{localStorage.setItem('lang',l)}catch(x){}}
 const MP=root.dataset.page;try{L=root.dataset.lang||localStorage.getItem('lang')||'he'}catch(x){L=root.dataset.lang||'he'}
 setLang(L);
