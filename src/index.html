@@ -156,7 +156,7 @@ footer .flinks a{color:#fff}
 .ptype li::marker{color:var(--leaf);font-weight:600}
 @media(max-width:900px){.ptypes{grid-template-columns:minmax(0,1fr)}}
 @supports not (aspect-ratio:1/1){.ph.vid{height:56.25vw;max-height:92vh}.gal img,.proj img,.proj video,.proj .slot{height:auto}}
-.vision{text-align:center;padding-bottom:0}.vision .kick{color:var(--leaf)}.vq{max-width:860px;margin:6px auto 0;font-size:clamp(20px,2.4vw,28px);line-height:1.5;font-weight:500;color:var(--deep)}.cph{background:var(--foot);color:#fff;padding:120px max(5vw,16px) 56px}.cpg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}.cpt h1{font-size:clamp(36px,4.6vw,64px);margin:0}.cpg img{display:block;width:100%;height:auto;border-radius:10px}@media(max-width:800px){.cph{padding-top:100px;padding-bottom:32px}.cpg{grid-template-columns:minmax(0,1fr);gap:24px}}.cph2{min-height:clamp(440px,42vw,640px);display:grid;align-items:center;padding:110px max(5vw,16px) 64px;background:#dfe9cf url(media/contact-bg.jpg) center bottom/cover no-repeat}.cpg2{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:clamp(24px,3vw,56px)}.cph2 .clogo{display:block;width:clamp(110px,12vw,200px);height:auto;flex:none}.cpt2{max-width:540px}@media(max-width:700px){.cpg2{flex-direction:column-reverse;text-align:center;justify-content:center;gap:34px}}.cph2 .kick{color:var(--leaf)}.cph2 h1{font-size:clamp(36px,4.6vw,64px);margin:0;color:var(--foot);text-shadow:0 0 18px rgba(255,255,255,.75),0 0 4px rgba(255,255,255,.6)}.eqg.eqg2{margin-top:12px}html[dir=ltr] .cph2{background-image:url(media/contact-bg-ltr.jpg)}</style>
+.vision{text-align:center;padding-bottom:0}.vision .kick{color:var(--leaf)}.vq{max-width:860px;margin:6px auto 0;font-size:clamp(20px,2.4vw,28px);line-height:1.5;font-weight:500;color:var(--deep)}.cph{background:var(--foot);color:#fff;padding:120px max(5vw,16px) 56px}.cpg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}.cpt h1{font-size:clamp(36px,4.6vw,64px);margin:0}.cpg img{display:block;width:100%;height:auto;border-radius:10px}@media(max-width:800px){.cph{padding-top:100px;padding-bottom:32px}.cpg{grid-template-columns:minmax(0,1fr);gap:24px}}.cph2{min-height:clamp(440px,42vw,640px);display:grid;align-items:center;padding:110px max(5vw,16px) 64px;background:#dfe9cf url(media/contact-bg.jpg) center bottom/cover no-repeat}.cpg2{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:clamp(24px,3vw,56px)}.cph2 .clogo{display:block;width:clamp(110px,12vw,200px);height:auto;flex:none}.cpt2{max-width:540px}@media(max-width:700px){.cpg2{flex-direction:column-reverse;text-align:center;justify-content:center;gap:34px}}.cph2 .kick{color:var(--leaf)}.cph2 h1{font-size:clamp(36px,4.6vw,64px);margin:0;color:var(--foot);text-shadow:0 0 18px rgba(255,255,255,.75),0 0 4px rgba(255,255,255,.6)}.eqg.eqg2{margin-top:12px}html[dir=ltr] .cph2{background-image:url(media/contact-bg-ltr.jpg)}.ok.err{background:#8a2b1f}.send[disabled]{opacity:.6;cursor:wait}</style>
 
 
 <a class="skip" href="#main" id="skip" data-en="Skip to main content">דילוג לתוכן הראשי</a>
@@ -332,15 +332,15 @@ footer .flinks a{color:#fff}
     <div>
       <p class="lead" data-en="We would be glad to hear about your challenge, in the process, the plant or the lab. One of our experts will get back to you shortly.">נשמח לשמוע על האתגר שלכם, בתהליך, במפעל או במעבדה. צוות מומחים יחזור אליכם בהקדם.</p>
       <p><b data-en="Yakov Kahlon, Owner and Founder">יעקב כחלון, בעלים ומייסד</b><br><a href="mailto:FR-office@fert-res.com" dir="ltr">FR-office@fert-res.com</a><br><a href="tel:+972524708731" dir="ltr">+972-52-4708731</a></p>
-      <p class="note" data-en="Demo: the form is not connected yet.">בדמו: הטופס עדיין לא מחובר.</p>
     </div>
     <form id="f">
       <label><span data-en="Name">שם</span><input id="n" required autocomplete="name"></label>
       <label><span data-en="Company">חברה</span><input id="c" autocomplete="organization"></label>
       <label class="full"><span data-en="Email">אימייל</span><input id="e" type="email" required autocomplete="email"></label>
-      <label class="full"><span data-en="The challenge">האתגר</span><textarea id="m"></textarea></label>
+      <label class="full"><span data-en="The challenge">האתגר</span><textarea id="m" required></textarea></label>
+      <input type="checkbox" id="hp" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
       <button class="send" type="submit" data-en="Send">שליחה</button>
-      <div class="full" role="status"><div class="ok" id="ok" hidden data-en="Thanks! In the live site this will reach our inbox.">תודה! באתר האמיתי ההודעה תגיע לתיבת המייל שלנו.</div></div>
+      <div class="full" role="status"><div class="ok" id="ok" hidden data-en="Thank you! Your message was sent, and we will get back to you shortly.">תודה! הפנייה נשלחה, ונחזור אליכם בהקדם.</div><div class="ok err" id="err" hidden data-en="Sending failed. Please try again, or email us at FR-office@fert-res.com.">השליחה נכשלה. נסו שוב, או כתבו לנו ל-FR-office@fert-res.com.</div></div>
     </form>
   </div></div>
 </section>
@@ -483,7 +483,8 @@ addEventListener('hashchange',route);route();
 $('skip').addEventListener('click',ev=>{ev.preventDefault();const t=document.querySelector('.page.on h1')||$('main');t.focus()});
 mb.addEventListener('click',()=>{const o=tabs.classList.toggle('open');mb.setAttribute('aria-expanded',String(o))});addEventListener('keydown',ev=>{if(ev.key==='Escape'&&tabs.classList.contains('open')){tabs.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
 addEventListener('scroll',()=>hdr.classList.toggle('solid',scrollY>40),{passive:true});
-$('f').addEventListener('submit',ev=>{ev.preventDefault();$('ok').hidden=false});
+$('f').addEventListener('submit',async ev=>{ev.preventDefault();const f=$('f'),bt=f.querySelector('.send'),ok=$('ok'),er=$('err');ok.hidden=er.hidden=true;if($('hp').checked)return;bt.disabled=true;const v=id=>$(id).value.trim();
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:'95cd94e5-93da-489f-b58f-86cf4b409e30',subject:'פנייה חדשה מהאתר: '+v('n')+(v('c')?' ('+v('c')+')':''),from_name:'Fertilizer Research website',name:v('n'),company:v('c'),email:v('e'),message:v('m'),language:L==='he'?'עברית':'English',page:location.href})});const j=await r.json().catch(()=>({}));if(r.ok&&j.success!==false){ok.hidden=false;f.reset()}else er.hidden=false}catch(x){er.hidden=false}bt.disabled=false});
 if(document.getElementById('hv')){const hv=$('hv'),sb=$('snd'),sl=sb.querySelector('span');
 function upd(){sb.classList.toggle('on',!hv.muted);const t=hv.muted?['הפעלת קול','Sound on']:['השתקה','Mute'];sl.dataset.he=t[0];sl.dataset.en=t[1];sl.textContent=L==='he'?t[0]:t[1]}
 sb.addEventListener('click',()=>{if(hv.muted){hv.muted=false;hv.currentTime=0;hv.play().catch(()=>{})}else hv.muted=true;upd()});
