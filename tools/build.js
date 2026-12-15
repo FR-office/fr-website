@@ -27,7 +27,7 @@ const esc=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')
   await pg.goto('file://'+tmp+'#'+p);await pg.waitForTimeout(400);
   const rel=url(l,p);const depth=rel.split('/').filter(Boolean).length;const base=depth?'../'.repeat(depth):'./';
   const [title,desc]=META[p][l];const other=l==='he'?'en':'he';
-  const head=(INDEX?'':'<meta name="robots" content="noindex,nofollow">')+
+  const head='<meta name="google-site-verification" content="HWhIL0Qm_chRt_U2hWPxnkE3AgIh_EDH3GcqL5Vos_c">'+(INDEX?'':'<meta name="robots" content="noindex,nofollow">')+
    `<title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><base href="${base}">`+
    `<link rel="canonical" href="${SITE+rel}"><link rel="alternate" hreflang="he" href="${SITE+url('he',p)}"><link rel="alternate" hreflang="en" href="${SITE+url('en',p)}"><link rel="alternate" hreflang="x-default" href="${SITE+url('he',p)}">`+
    `<meta property="og:type" content="website"><meta property="og:site_name" content="${l==='he'?'מחקר דשנים':'Fertilizer Research'}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE+rel}"><meta property="og:image" content="${SITE}media/og.jpg"><meta property="og:locale" content="${l==='he'?'he_IL':'en_US'}">`+
