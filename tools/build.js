@@ -4,8 +4,8 @@ const {chromium}=require('playwright');const fs=require('fs');const path=require
 const ROOT=path.resolve(__dirname,'..');const SITE='https://www.fert-res.com/';const INDEX=process.argv.includes('--index');
 const PAGES={home:'',capabilities:'capabilities/',projects:'projects/',labs:'about/',contact:'contact/',access:'accessibility/'};
 const META={
- home:{he:['מחקר דשנים | מו״פ יישומי לדשנים, חומצות ומינרלים','מחקר דשנים: קבוצת מו״פ יישומי לתעשייה הכימית. פיתוח תהליכים לייצור דשנים וחומצה זרחתית וגופריתית, מהמעבדה דרך פיילוט ועד המפעל, בישראל ובעולם.'],
-  en:['Fertilizer Research | Applied R&D for fertilizers, acids and minerals','Fertilizer Research is an applied R&D group for the chemical industry: fertilizer and phosphoric/sulfuric acid process development, from lab to pilot to plant, worldwide.']},
+ home:{he:['מחקר דשנים | מו״פ יישומי לדשנים, חומצות ומינרלים','צוות מו״פ משולב עם עשרות שנות ניסיון בכיר בתעשייה הכימית ובמעבדה. אנחנו מלווים תהליכים בכל שלב, עד קנה מידה תעשייתי, ומשלבים ידע מעמיק מהמפעל עם פיתוח מדעי קפדני.'],
+  en:['Fertilizer Research | Applied R&D for fertilizers, acids and minerals','An integrated R&D team with decades of senior experience in the chemical industry and the laboratory. We support processes at every stage, up to full industrial scale, combining deep plant know-how with rigorous scientific development.']},
  capabilities:{he:['יכולות: פיתוח תהליכים, העשרת פוספט ואשלג, גמלון | מחקר דשנים','13 תחומי מומחיות: ייצור דשנים וחומצות, העשרת פוספט ואשלג, גמלון וגמדון, אופטימיזציה ושיפור תפוקה, גיבוש, חילוף יונים, טיפול בפסולת וסקרי סיכונים.'],
   en:['Capabilities: fertilizer process development, phosphate and potash beneficiation, scale-up | Fertilizer Research','Our expertise: fertilizer and acid production, phosphate and potash beneficiation, scale-up, process optimization and debottlenecking, crystallization, ion exchange, extraction, risk assessment.']},
  projects:{he:['פרויקטים נבחרים בדשנים, חומצות ומינרלים | מחקר דשנים','פרויקטים נבחרים מהמעבדה ועד המפעל: חומצה זרחתית וגופריתית, MAP ו־SOP, העשרת אשלג וקוורץ, ליתיום, פוספוגבס ופסולת תעשייתית, בישראל ובעולם.'],
